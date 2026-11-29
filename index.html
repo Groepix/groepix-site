@@ -39,6 +39,8 @@ h1{margin:0;font-size:34px;line-height:1;font-weight:700}h1 span{color:var(--y)}
 button{font:inherit;font-weight:600;border-radius:999px;min-height:44px;padding:0 20px;cursor:pointer;border:2px solid #fff;background:transparent;color:#fff}
 button.main{background:var(--y);border-color:var(--y);color:var(--tink)}
 button:disabled{opacity:.4;cursor:default}
+a.yt{display:inline-flex;align-items:center;gap:8px;font-weight:600;border-radius:999px;min-height:44px;padding:0 20px;background:#FF0033;color:#fff;text-decoration:none}
+a.yt:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 .card{background:var(--panel);border-radius:20px;padding:18px;margin-top:18px}
 .card h2{margin:0 0 6px;font-size:24px;line-height:1.1}
 .grid-res{font-size:26px;line-height:1.15;letter-spacing:2px;margin:10px 0}
@@ -72,7 +74,7 @@ button:disabled{opacity:.4;cursor:default}
 <div class="card" id="uitslag" hidden>
   <h2 id="uitkop"></h2>
   <div class="grid-res" id="res"></div>
-  <div class="btns" style="justify-content:flex-start"><button class="main" id="deel">Kopieer mijn uitslag</button></div>
+  <div class="btns" style="justify-content:flex-start"><button class="main" id="deel">Kopieer mijn uitslag</button><a class="yt" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ Bekijk de video op YouTube</a></div>
   <div class="stats"><div><b id="sGesp">0</b><span>gespeeld</span></div><div><b id="sReeks">0</b><span>dagen op rij</span></div><div><b id="sFout">0</b><span>zonder fouten</span></div></div>
   <div class="sub" id="aftel"></div>
 </div>
@@ -83,9 +85,10 @@ button:disabled{opacity:.4;cursor:default}
 <div class="card how">
   <h2>Hoe werkt het?</h2>
   <p>Vind 4 groepen van 4 plaatjes die iets gemeen hebben. Kies 4 plaatjes en druk op Controleer.</p>
-  <p>🟡 geel is de makkelijkste groep, 🩷 roze de lastigste, vaak een woordgrap. Je mag 4 fouten maken.</p>
+  <p>🟡 geel is de makkelijkste groep, 🩷 roze de lastigste, maar wel logisch. Je mag 4 fouten maken.</p>
   <p>Elke dag een nieuwe puzzel. Deel je kleuren met vrienden en kijk wie het best scoort!</p>
 </div>
+<div class="card" style="text-align:center"><h2>Elke dag een video-puzzel</h2><p class="how" style="margin:6px 0 12px">Lukt het jou binnen 15 seconden? Kijk de dagelijkse puzzel op ons YouTube-kanaal.</p><a class="yt" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ Groepix op YouTube</a></div>
 <p class="note">Ook te volgen als @groepix.nl op TikTok, Instagram, Facebook en YouTube</p>
 </div>
 <script>
