@@ -1657,5 +1657,558 @@
    "🌰": "kastanje",
    "🥜": "pinda"
   }
+ },
+ {
+  "datum": "2026-12-14",
+  "id": "nr40",
+  "nr": "#40",
+  "raster": [
+   "🧾",
+   "🐢",
+   "📱",
+   "☄️",
+   "🛒",
+   "🔋",
+   "🦎",
+   "💧",
+   "🏷️",
+   "🪂",
+   "🐍",
+   "💻",
+   "🧺",
+   "❄️",
+   "📷",
+   "🐊"
+  ],
+  "groepen": [
+   [
+    "Reptielen",
+    [
+     "🐊",
+     "🦎",
+     "🐍",
+     "🐢"
+    ]
+   ],
+   [
+    "Boodschappen doen",
+    [
+     "🛒",
+     "🧺",
+     "🏷️",
+     "🧾"
+    ]
+   ],
+   [
+    "Kun je opladen",
+    [
+     "📱",
+     "💻",
+     "🔋",
+     "📷"
+    ]
+   ],
+   [
+    "Valt uit de lucht",
+    [
+     "❄️",
+     "🪂",
+     "☄️",
+     "💧"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🧾": "bonnetje",
+   "🐢": "schildpad",
+   "📱": "telefoon",
+   "☄️": "meteoor",
+   "🛒": "karretje",
+   "🔋": "batterij",
+   "🦎": "hagedis",
+   "💧": "druppel",
+   "🏷️": "prijs",
+   "🪂": "parachute",
+   "🐍": "slang",
+   "💻": "laptop",
+   "🧺": "mandje",
+   "❄️": "sneeuw",
+   "📷": "camera",
+   "🐊": "krokodil"
+  }
+ },
+ {
+  "datum": "2026-12-15",
+  "id": "nr41",
+  "nr": "#41",
+  "raster": [
+   "🧵",
+   "💒",
+   "🧸",
+   "🍩",
+   "🧷",
+   "🥂",
+   "☁️",
+   "🍰",
+   "🪡",
+   "💐",
+   "🧶",
+   "🥧",
+   "✂️",
+   "💍",
+   "🪶",
+   "🧁"
+  ],
+  "groepen": [
+   [
+    "Gebak",
+    [
+     "🍰",
+     "🧁",
+     "🍩",
+     "🥧"
+    ]
+   ],
+   [
+    "Naaien",
+    [
+     "🧵",
+     "🪡",
+     "✂️",
+     "🧷"
+    ]
+   ],
+   [
+    "Op een bruiloft",
+    [
+     "💒",
+     "💍",
+     "💐",
+     "🥂"
+    ]
+   ],
+   [
+    "Is zacht",
+    [
+     "🧸",
+     "🪶",
+     "☁️",
+     "🧶"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🧵": "garen",
+   "💒": "kerkje",
+   "🧸": "knuffel",
+   "🍩": "donut",
+   "🧷": "speld",
+   "🥂": "glazen",
+   "☁️": "wolk",
+   "🍰": "taartje",
+   "🪡": "naald",
+   "💐": "boeket",
+   "🧶": "wol",
+   "🥧": "appeltaart",
+   "✂️": "schaar",
+   "💍": "ring",
+   "🪶": "veer",
+   "🧁": "cupcake"
+  }
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "nr42",
+  "nr": "#42",
+  "raster": [
+   "🦕",
+   "⛺",
+   "🐆",
+   "🪑",
+   "🐴",
+   "🦚",
+   "🔦",
+   "🐈",
+   "🛋️",
+   "🐸",
+   "🦁",
+   "🧭",
+   "🚽",
+   "🎒",
+   "🐧",
+   "🐯"
+  ],
+  "groepen": [
+   [
+    "Familie van de kat",
+    [
+     "🦁",
+     "🐯",
+     "🐆",
+     "🐈"
+    ]
+   ],
+   [
+    "Kamperen",
+    [
+     "⛺",
+     "🎒",
+     "🔦",
+     "🧭"
+    ]
+   ],
+   [
+    "Komt uit een ei",
+    [
+     "🐧",
+     "🦕",
+     "🐸",
+     "🦚"
+    ]
+   ],
+   [
+    "Kun je op zitten",
+    [
+     "🛋️",
+     "🪑",
+     "🚽",
+     "🐴"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🦕": "dino",
+   "⛺": "tent",
+   "🐆": "luipaard",
+   "🪑": "stoel",
+   "🐴": "paard",
+   "🦚": "pauw",
+   "🔦": "zaklamp",
+   "🐈": "poes",
+   "🛋️": "bank",
+   "🐸": "kikker",
+   "🦁": "leeuw",
+   "🧭": "kompas",
+   "🚽": "wc",
+   "🎒": "rugzak",
+   "🐧": "pinguïn",
+   "🐯": "tijger"
+  }
+ },
+ {
+  "datum": "2026-12-17",
+  "id": "nr43",
+  "nr": "#43",
+  "raster": [
+   "🚦",
+   "🧀",
+   "🧯",
+   "🍯",
+   "🛑",
+   "🥛",
+   "🔥",
+   "🧴",
+   "🍮",
+   "🚸",
+   "🪜",
+   "🥜",
+   "⛔",
+   "🍦",
+   "🚨",
+   "🧈"
+  ],
+  "groepen": [
+   [
+    "Zuivel",
+    [
+     "🧀",
+     "🥛",
+     "🍦",
+     "🍮"
+    ]
+   ],
+   [
+    "In het verkeer",
+    [
+     "🚦",
+     "🛑",
+     "🚸",
+     "⛔"
+    ]
+   ],
+   [
+    "Bij de brandweer",
+    [
+     "🧯",
+     "🪜",
+     "🚨",
+     "🔥"
+    ]
+   ],
+   [
+    "Kun je smeren",
+    [
+     "🍯",
+     "🧴",
+     "🥜",
+     "🧈"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🚦": "stoplicht",
+   "🧀": "kaas",
+   "🧯": "blusser",
+   "🍯": "honing",
+   "🛑": "stopbord",
+   "🥛": "melk",
+   "🔥": "vuur",
+   "🧴": "crème",
+   "🍮": "pudding",
+   "🚸": "oversteken",
+   "🪜": "ladder",
+   "🥜": "pindakaas",
+   "⛔": "verbod",
+   "🍦": "ijsje",
+   "🚨": "sirene",
+   "🧈": "boter"
+  }
+ },
+ {
+  "datum": "2026-12-18",
+  "id": "nr44",
+  "nr": "#44",
+  "raster": [
+   "🍂",
+   "😡",
+   "🎠",
+   "🥄",
+   "☀️",
+   "🎟️",
+   "😢",
+   "🍴",
+   "🎡",
+   "🌸",
+   "🥢",
+   "😱",
+   "⛄",
+   "🔪",
+   "🎢",
+   "😍"
+  ],
+  "groepen": [
+   [
+    "Gevoelens",
+    [
+     "😡",
+     "😢",
+     "😱",
+     "😍"
+    ]
+   ],
+   [
+    "Bestek",
+    [
+     "🍴",
+     "🥄",
+     "🔪",
+     "🥢"
+    ]
+   ],
+   [
+    "De vier seizoenen",
+    [
+     "🌸",
+     "☀️",
+     "🍂",
+     "⛄"
+    ]
+   ],
+   [
+    "In het pretpark",
+    [
+     "🎡",
+     "🎠",
+     "🎢",
+     "🎟️"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🍂": "herfst",
+   "😡": "boos",
+   "🎠": "draaimolen",
+   "🥄": "lepel",
+   "☀️": "zomer",
+   "🎟️": "kaartje",
+   "😢": "verdrietig",
+   "🍴": "vork",
+   "🎡": "reuzenrad",
+   "🌸": "lente",
+   "🥢": "stokjes",
+   "😱": "bang",
+   "⛄": "winter",
+   "🔪": "mes",
+   "🎢": "achtbaan",
+   "😍": "verliefd"
+  }
+ },
+ {
+  "datum": "2026-12-19",
+  "id": "nr45",
+  "nr": "#45",
+  "raster": [
+   "🦛",
+   "🌙",
+   "🪟",
+   "🔑",
+   "🦒",
+   "🛏️",
+   "🫙",
+   "🍬",
+   "💤",
+   "🐘",
+   "💳",
+   "🪞",
+   "🪥",
+   "💡",
+   "🦏",
+   "🪙"
+  ],
+  "groepen": [
+   [
+    "Op safari",
+    [
+     "🦒",
+     "🦏",
+     "🦛",
+     "🐘"
+    ]
+   ],
+   [
+    "Bedtijd",
+    [
+     "🛏️",
+     "🪥",
+     "💤",
+     "🌙"
+    ]
+   ],
+   [
+    "Is van glas",
+    [
+     "🪟",
+     "🪞",
+     "💡",
+     "🫙"
+    ]
+   ],
+   [
+    "Past in je broekzak",
+    [
+     "🔑",
+     "🪙",
+     "🍬",
+     "💳"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🦛": "nijlpaard",
+   "🌙": "maan",
+   "🪟": "raam",
+   "🔑": "sleutel",
+   "🦒": "giraf",
+   "🛏️": "bed",
+   "🫙": "pot",
+   "🍬": "snoepje",
+   "💤": "slaap",
+   "🐘": "olifant",
+   "💳": "pinpas",
+   "🪞": "spiegel",
+   "🪥": "poetsen",
+   "💡": "lamp",
+   "🦏": "neushoorn",
+   "🪙": "munt"
+  }
+ },
+ {
+  "datum": "2026-12-20",
+  "id": "bb07",
+  "nr": "Breinbreker #7",
+  "raster": [
+   "🥞",
+   "🏐",
+   "🌭",
+   "🛟",
+   "🍪",
+   "🎾",
+   "🧊",
+   "🍗",
+   "🥚",
+   "🏓",
+   "🪵",
+   "🌽",
+   "🍟",
+   "🏸",
+   "🦆",
+   "🍢"
+  ],
+  "groepen": [
+   [
+    "Op de barbecue",
+    [
+     "🌭",
+     "🍗",
+     "🌽",
+     "🍢"
+    ]
+   ],
+   [
+    "Sport met een net",
+    [
+     "🏐",
+     "🎾",
+     "🏓",
+     "🏸"
+    ]
+   ],
+   [
+    "Kun je bakken",
+    [
+     "🥚",
+     "🥞",
+     "🍪",
+     "🍟"
+    ]
+   ],
+   [
+    "Blijft drijven",
+    [
+     "🛟",
+     "🧊",
+     "🪵",
+     "🦆"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🥞": "pannenkoek",
+   "🏐": "volleybal",
+   "🌭": "worstje",
+   "🛟": "zwemband",
+   "🍪": "koekjes",
+   "🎾": "tennis",
+   "🧊": "ijsblokje",
+   "🍗": "kippenpoot",
+   "🥚": "ei",
+   "🏓": "pingpong",
+   "🪵": "hout",
+   "🌽": "maïs",
+   "🍟": "friet",
+   "🏸": "badminton",
+   "🦆": "eend",
+   "🍢": "spies"
+  }
  }
 ]
