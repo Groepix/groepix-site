@@ -40,14 +40,8 @@ small{color:var(--soft)}
 <h1>Gratis werkbladen voor in de klas 🧩</h1>
 <p>Plaatjespuzzels om te printen. Op elk blad staan 16 plaatjes met een woordje eronder. Ze horen in 4 groepjes van 4. De kinderen kleuren de plaatjes die bij elkaar horen in dezelfde kleur en schrijven op wat ze gemeen hebben.</p>
 
-<div class="card wb">
-  <img src="werkblad-1-voorbeeld.png" alt="Voorbeeld van een puzzelblad: 16 plaatjes in een raster met lijntjes eronder" width="420" height="594">
-  <div>
-    <h2>Werkblad 1</h2>
-    <p>5 makkelijke puzzels (dieren, weer, kleding, sport, eten en meer) met een antwoordenblad. Geschikt vanaf ongeveer groep 4.</p>
-    <a class="btn" href="groepix-werkblad-1.pdf" download>⬇ Download werkblad 1 (pdf)</a>
-  </div>
-</div>
+<div id="lijst"></div>
+<noscript><div class="card wb"><div><h2>Werkblad 1</h2><a class="btn" href="groepix-werkblad-1.pdf" download>⬇ Download werkblad 1 (pdf)</a></div></div></noscript>
 
 <div class="card">
   <h2>Zo gebruik je het</h2>
@@ -61,9 +55,18 @@ small{color:var(--soft)}
 
 <div class="card">
   <h2>Gratis te gebruiken</h2>
-  <p>Je mag de werkbladen gratis printen, kopiëren en gebruiken in je klas of op je school. Nieuwe werkbladen komen op deze pagina.</p>
+  <p>Je mag de werkbladen gratis printen, kopiëren en gebruiken in je klas of op je school. Om de twee weken komt er een nieuw werkblad bij op deze pagina.</p>
   <small>Vragen of ideeën? Stuur een berichtje via Instagram of Facebook: @groepix.nl</small>
 </div>
 </main>
+<script>
+fetch('werkbladen.json',{cache:'no-store'}).then(r=>r.json()).then(l=>{
+  const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.getElementById('lijst').innerHTML=l.slice().reverse().map((w,i)=>`<div class="card wb">
+  <img src="werkblad-${w.nummer}-voorbeeld.png" alt="Voorbeeld van ${e(w.titel)}: 16 plaatjes in een raster met lijntjes eronder" width="420" height="594" loading="lazy">
+  <div><h2>${e(w.titel)}${i===0&&l.length>1?' <small style="color:var(--y)">· nieuw</small>':''}</h2><p>${e(w.beschrijving)}</p>
+  <a class="btn" href="groepix-werkblad-${w.nummer}.pdf" download>⬇ Download ${e(w.titel.toLowerCase())} (pdf)</a></div></div>`).join('')
+}).catch(()=>{document.getElementById('lijst').innerHTML='<div class="card wb"><div><h2>Werkblad 1</h2><a class="btn" href="groepix-werkblad-1.pdf" download>⬇ Download werkblad 1 (pdf)</a></div></div>'});
+</script>
 </body>
 </html>
