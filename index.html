@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Groepix – puzzel van de dag</title>
-<meta name="description" content="Elke dag een nieuwe plaatjespuzzel: vind 4 groepen van 4. Gratis, in het Nederlands, voor jong en oud.">
+<title>Groepix – Nederlandse plaatjespuzzel van de dag, zoals Connections</title>
+<meta name="description" content="Elke dag een gratis Nederlandse plaatjespuzzel: vind 4 groepen van 4, net als Connections. Een hersenkraker voor jong en oud, ook voor in de klas.">
 <meta name="google-site-verification" content="j2jRheUiwv-WWfbQ_eTRs2BUPpYR_RMoXEZqYjEEppM" />
 <meta name="theme-color" content="#16213E">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -22,6 +22,12 @@
 <meta property="og:locale" content="nl_NL">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://groepix.nl/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Groepix","url":"https://groepix.nl/","inLanguage":"nl","description":"Elke dag een gratis Nederlandse plaatjespuzzel: vind 4 groepen van 4."},
+{"@type":"Game","name":"Groepix","url":"https://groepix.nl/","inLanguage":"nl","isAccessibleForFree":true,"genre":["puzzel","denkspel","woordspel"],"audience":{"@type":"PeopleAudience","suggestedMinAge":8},"description":"Dagelijkse plaatjespuzzel in het Nederlands, een beetje zoals Connections: verdeel 16 plaatjes in 4 groepen van 4.","sameAs":["https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw","https://www.tiktok.com/@groepix.nl","https://www.instagram.com/groepix.nl/","https://www.facebook.com/profile.php?id=61595818173992"]}
+]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -94,7 +100,7 @@ a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset
 <div class="card" id="uitslag" hidden>
   <h2 id="uitkop"></h2>
   <div class="grid-res" id="res"></div>
-  <div class="btns" style="justify-content:flex-start"><button class="main" id="deelnu">Deel met vrienden 📲</button><button id="deel">Kopieer</button><a class="yt" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ Bekijk de video op YouTube</a></div>
+  <div class="btns" style="justify-content:flex-start"><button class="main" id="deelnu">Deel met vrienden 📲</button><a class="yt" id="wa" style="background:#25D366" href="https://wa.me/" target="_blank" rel="noopener">💬 WhatsApp</a><button id="deel">Kopieer</button><a class="yt" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ Bekijk de video op YouTube</a></div>
   <div class="stats"><div><b id="sGesp">0</b><span>gespeeld</span></div><div><b id="sReeks">0</b><span>dagen op rij</span></div><div><b id="sFout">0</b><span>zonder fouten</span></div></div>
   <div class="sub" id="aftel"></div>
 </div>
@@ -104,6 +110,7 @@ a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset
 </div>
 <div class="card how">
   <h2>Hoe werkt het?</h2>
+  <p>Groepix is een gratis Nederlandse plaatjespuzzel, een beetje zoals Connections van de New York Times, maar dan met plaatjes. Leuk voor kinderen vanaf een jaar of 8, voor ouders, opa's en oma's, en voor in de klas.</p>
   <p>Vind 4 groepen van 4 plaatjes die iets gemeen hebben. Kies 4 plaatjes en druk op Controleer.</p>
   <p>🟡 geel is de makkelijkste groep, 🩷 roze de lastigste, maar wel logisch. Je mag 4 fouten maken.</p>
   <p>Elke dag een nieuwe puzzel. Deel je kleuren met vrienden en kijk wie het best scoort!</p>
@@ -164,7 +171,7 @@ function check(){
   teken();if(klaar)einde(true);
 }
 function uitslagTekst(){
-  return `Groepix ${pz.nr}\n`+pogingen.map(p=>p.kleuren.map(k=>VAK[k]).join('')).join('\n')+`\nSpeel mee: groepix.nl`;
+  return `Groepix ${pz.nr}\n`+pogingen.map(p=>p.kleuren.map(k=>VAK[k]).join('')).join('\n')+`\nLukt het jou beter? 😏 Speel mee: groepix.nl`;
 }
 function einde(nu){
   const gew=fouten()<4;
@@ -191,6 +198,7 @@ $('hussel').addEventListener('click',()=>{for(let i=over.length-1;i>0;i--){const
 $('deelnu').addEventListener('click',async()=>{const t=uitslagTekst().replace('groepix.nl','https://groepix.nl');
   if(navigator.share){try{await navigator.share({text:t})}catch(e){}}
   else{window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank','noopener')}});
+$('wa').addEventListener('click',ev=>{ev.preventDefault();window.open('https://wa.me/?text='+encodeURIComponent(uitslagTekst().replace('groepix.nl','https://groepix.nl')),'_blank','noopener')});
 if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{})}
 $('deel').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(uitslagTekst());$('deel').textContent='Gekopieerd! Plak hem in de app 📋'}catch(e){$('deel').textContent='Kopiëren lukte niet';$('res').textContent=uitslagTekst()}});
 $('arch').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){laad(+b.dataset.i);window.scrollTo({top:0,behavior:'smooth'})}});
