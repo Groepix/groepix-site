@@ -76,7 +76,8 @@
    "🖋️": "pen",
    "😈": "duiveltje",
    "🍇": "druiven"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-11-24",
@@ -155,7 +156,8 @@
    "🦘": "kangoeroe",
    "🦗": "sprinkhaan",
    "🪀": "jojo"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-11-25",
@@ -234,7 +236,8 @@
    "🙏": "handen",
    "🎁": "cadeau",
    "🥛": "melk"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-11-26",
@@ -313,7 +316,8 @@
    "🦥": "luiaard",
    "🥅": "doel",
    "🍅": "tomaat"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-11-27",
@@ -392,7 +396,8 @@
    "🩲": "zwembroek",
    "🦺": "hesje",
    "🪜": "ladder"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-11-28",
@@ -471,7 +476,8 @@
    "🛡️": "schild",
    "🫖": "theepot",
    "🖥️": "scherm"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-11-29",
@@ -550,7 +556,8 @@
    "🐪": "kameel",
    "🛏️": "bed",
    "🐀": "rat"
-  }
+  },
+  "niveau": "moeilijk"
  },
  {
   "datum": "2026-11-30",
@@ -629,7 +636,8 @@
    "🧦": "sokken",
    "🧺": "mand",
    "🩺": "stethoscoop"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-01",
@@ -708,7 +716,8 @@
    "🦩": "flamingo",
    "🧠": "hersenen",
    "🌸": "bloesem"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-02",
@@ -787,7 +796,8 @@
    "🥚": "ei",
    "🧈": "boter",
    "🪕": "banjo"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-03",
@@ -866,7 +876,8 @@
    "🎇": "sterretje",
    "🏮": "lampion",
    "🎆": "vuurwerk"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-04",
@@ -945,7 +956,8 @@
    "🦝": "wasbeer",
    "🧇": "stroopwafel",
    "🧡": "oranje"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-05",
@@ -1024,7 +1036,8 @@
    "🦔": "egel",
    "🦧": "orang-oetan",
    "🧣": "sjaal"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-06",
@@ -1103,7 +1116,8 @@
    "💳": "pinpas",
    "🎫": "ticket",
    "🗺️": "plattegrond"
-  }
+  },
+  "niveau": "moeilijk"
  },
  {
   "datum": "2026-12-07",
@@ -1182,7 +1196,8 @@
    "🚪": "deur",
    "🏠": "huis",
    "🧳": "koffer"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-08",
@@ -1261,7 +1276,8 @@
    "🎈": "ballon",
    "🎉": "confetti",
    "🧨": "rotje"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-09",
@@ -1340,7 +1356,8 @@
    "⚾": "honkbal",
    "🥏": "frisbee",
    "🐭": "muis"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-10",
@@ -1419,7 +1436,8 @@
    "🍓": "aardbei",
    "🌹": "roos",
    "🚒": "brandweer"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-11",
@@ -1498,7 +1516,8 @@
    "🦜": "papegaai",
    "🦆": "eend",
    "🐧": "pinguïn"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-12",
@@ -1577,7 +1596,8 @@
    "🧸": "knuffel",
    "🎮": "game",
    "📚": "boeken"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-13",
@@ -1656,7 +1676,8 @@
    "🥥": "kokos",
    "🌰": "kastanje",
    "🥜": "pinda"
-  }
+  },
+  "niveau": "moeilijk"
  },
  {
   "datum": "2026-12-14",
@@ -1735,7 +1756,8 @@
    "❄️": "sneeuw",
    "📷": "camera",
    "🐊": "krokodil"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-15",
@@ -1814,7 +1836,8 @@
    "💍": "ring",
    "🪶": "veer",
    "🧁": "cupcake"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-16",
@@ -1893,7 +1916,8 @@
    "🎒": "rugzak",
    "🐧": "pinguïn",
    "🐯": "tijger"
-  }
+  },
+  "niveau": "makkelijk"
  },
  {
   "datum": "2026-12-17",
@@ -1972,6 +1996,87 @@
    "🍦": "ijsje",
    "🚨": "sirene",
    "🧈": "boter"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-17",
+  "id": "bb09",
+  "nr": "Breinbreker #9",
+  "niveau": "moeilijk",
+  "raster": [
+   "🥏",
+   "🎈",
+   "🦜",
+   "🪅",
+   "🐝",
+   "🦆",
+   "🐧",
+   "🪃",
+   "🦇",
+   "🪁",
+   "🦉",
+   "🎯",
+   "🦋",
+   "🪀",
+   "🪰",
+   "⚾"
+  ],
+  "groepen": [
+   [
+    "Heeft een snavel",
+    [
+     "🦆",
+     "🦜",
+     "🐧",
+     "🦉"
+    ]
+   ],
+   [
+    "Vliegt, maar is geen vogel",
+    [
+     "🦇",
+     "🦋",
+     "🐝",
+     "🪰"
+    ]
+   ],
+   [
+    "Gooi je door de lucht",
+    [
+     "🪃",
+     "🥏",
+     "🎯",
+     "⚾"
+    ]
+   ],
+   [
+    "Hangt aan een touw",
+    [
+     "🎈",
+     "🪀",
+     "🪅",
+     "🪁"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🦆": "eend",
+   "🦜": "papegaai",
+   "🐧": "pinguïn",
+   "🦉": "uil",
+   "🦇": "vleermuis",
+   "🦋": "vlinder",
+   "🐝": "bij",
+   "🪰": "vlieg",
+   "🪃": "boemerang",
+   "🥏": "frisbee",
+   "🎯": "darts",
+   "⚾": "honkbal",
+   "🎈": "ballon",
+   "🪀": "jojo",
+   "🪅": "piñata",
+   "🪁": "vlieger"
   }
  },
  {
@@ -2051,6 +2156,87 @@
    "🔪": "mes",
    "🎢": "achtbaan",
    "😍": "verliefd"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-18",
+  "id": "bb10",
+  "nr": "Breinbreker #10",
+  "niveau": "moeilijk",
+  "raster": [
+   "🧀",
+   "🫖",
+   "🧃",
+   "🥛",
+   "🪣",
+   "☕",
+   "🍳",
+   "🥬",
+   "🥞",
+   "🍿",
+   "🍚",
+   "🥒",
+   "🧳",
+   "🍞",
+   "🧺",
+   "🧈"
+  ],
+  "groepen": [
+   [
+    "Kun je inschenken",
+    [
+     "🫖",
+     "☕",
+     "🥛",
+     "🧃"
+    ]
+   ],
+   [
+    "Bewaar je in de koelkast",
+    [
+     "🧈",
+     "🧀",
+     "🥬",
+     "🥒"
+    ]
+   ],
+   [
+    "Heeft een handvat",
+    [
+     "🧳",
+     "🪣",
+     "🍳",
+     "🧺"
+    ]
+   ],
+   [
+    "Kan aanbranden",
+    [
+     "🥞",
+     "🍿",
+     "🍞",
+     "🍚"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🫖": "theepot",
+   "☕": "koffie",
+   "🥛": "melk",
+   "🧃": "sap",
+   "🧈": "boter",
+   "🧀": "kaas",
+   "🥬": "sla",
+   "🥒": "komkommer",
+   "🧳": "koffer",
+   "🪣": "emmer",
+   "🍳": "koekenpan",
+   "🧺": "mand",
+   "🥞": "pannenkoek",
+   "🍿": "popcorn",
+   "🍞": "brood",
+   "🍚": "rijst"
   }
  },
  {
@@ -2130,6 +2316,167 @@
    "💡": "lamp",
    "🦏": "neushoorn",
    "🪙": "munt"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-19",
+  "id": "bb11",
+  "nr": "Breinbreker #11",
+  "niveau": "moeilijk",
+  "raster": [
+   "🥼",
+   "🧥",
+   "🍜",
+   "🍣",
+   "🪙",
+   "👕",
+   "⛑️",
+   "👘",
+   "🧤",
+   "🥽",
+   "🥟",
+   "🍙",
+   "🍪",
+   "💿",
+   "🦺",
+   "🍕"
+  ],
+  "groepen": [
+   [
+    "Eet je met stokjes",
+    [
+     "🍣",
+     "🍜",
+     "🥟",
+     "🍙"
+    ]
+   ],
+   [
+    "Heeft mouwen",
+    [
+     "🧥",
+     "👕",
+     "🥼",
+     "👘"
+    ]
+   ],
+   [
+    "Plat en rond",
+    [
+     "🪙",
+     "💿",
+     "🍪",
+     "🍕"
+    ]
+   ],
+   [
+    "Draag je voor je veiligheid",
+    [
+     "🦺",
+     "⛑️",
+     "🥽",
+     "🧤"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🍣": "sushi",
+   "🍜": "noedels",
+   "🥟": "dumpling",
+   "🍙": "rijstbal",
+   "🧥": "jas",
+   "👕": "shirt",
+   "🥼": "labjas",
+   "👘": "kimono",
+   "🪙": "munt",
+   "💿": "cd",
+   "🍪": "koekje",
+   "🍕": "pizza",
+   "🦺": "hesje",
+   "⛑️": "helm",
+   "🥽": "stofbril",
+   "🧤": "handschoen"
+  }
+ },
+ {
+  "datum": "2026-12-20",
+  "id": "nr52",
+  "nr": "#52",
+  "niveau": "makkelijk",
+  "raster": [
+   "🏰",
+   "🏠",
+   "🔔",
+   "🧨",
+   "✏️",
+   "🖍️",
+   "🖊️",
+   "🚨",
+   "⛺",
+   "🛖",
+   "🐎",
+   "📢",
+   "🐑",
+   "🐐",
+   "🖌️",
+   "🐄"
+  ],
+  "groepen": [
+   [
+    "In de wei",
+    [
+     "🐄",
+     "🐑",
+     "🐎",
+     "🐐"
+    ]
+   ],
+   [
+    "Teken je mee",
+    [
+     "✏️",
+     "🖊️",
+     "🖍️",
+     "🖌️"
+    ]
+   ],
+   [
+    "Kun je in wonen",
+    [
+     "🏠",
+     "⛺",
+     "🏰",
+     "🛖"
+    ]
+   ],
+   [
+    "Maakt veel lawaai",
+    [
+     "🔔",
+     "📢",
+     "🚨",
+     "🧨"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🐄": "koe",
+   "🐑": "schaap",
+   "🐎": "paard",
+   "🐐": "geit",
+   "✏️": "potlood",
+   "🖊️": "pen",
+   "🖍️": "krijtje",
+   "🖌️": "kwast",
+   "🏠": "huis",
+   "⛺": "tent",
+   "🏰": "kasteel",
+   "🛖": "hut",
+   "🔔": "bel",
+   "📢": "megafoon",
+   "🚨": "sirene",
+   "🧨": "rotje"
   }
  },
  {
@@ -2209,7 +2556,8 @@
    "🏸": "badminton",
    "🦆": "eend",
    "🍢": "spies"
-  }
+  },
+  "niveau": "moeilijk"
  },
  {
   "datum": "2026-12-21",
@@ -2288,6 +2636,87 @@
    "🪞": "spiegel",
    "🐀": "rat",
    "🥪": "broodje"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-21",
+  "id": "bb12",
+  "nr": "Breinbreker #12",
+  "niveau": "moeilijk",
+  "raster": [
+   "⛸️",
+   "🏓",
+   "🥌",
+   "🃏",
+   "🎲",
+   "⚾",
+   "🏒",
+   "🦁",
+   "🏏",
+   "🎱",
+   "🏑",
+   "♟️",
+   "🧩",
+   "🐧",
+   "🀄",
+   "🏰"
+  ],
+  "groepen": [
+   [
+    "Op het ijs",
+    [
+     "⛸️",
+     "🥌",
+     "🐧",
+     "🏒"
+    ]
+   ],
+   [
+    "Speel je aan tafel",
+    [
+     "🏓",
+     "🎲",
+     "🀄",
+     "🧩"
+    ]
+   ],
+   [
+    "Sla je met een stok",
+    [
+     "🏏",
+     "⚾",
+     "🏑",
+     "🎱"
+    ]
+   ],
+   [
+    "Heeft een koning",
+    [
+     "♟️",
+     "🃏",
+     "🦁",
+     "🏰"
+    ]
+   ]
+  ],
+  "woorden": {
+   "⛸️": "schaatsen",
+   "🥌": "curling",
+   "🐧": "pinguïn",
+   "🏒": "ijshockey",
+   "🏓": "pingpong",
+   "🎲": "dobbelen",
+   "🀄": "mahjong",
+   "🧩": "puzzel",
+   "🏏": "cricket",
+   "⚾": "honkbal",
+   "🏑": "hockey",
+   "🎱": "biljart",
+   "♟️": "schaak",
+   "🃏": "kaarten",
+   "🦁": "leeuw",
+   "🏰": "kasteel"
   }
  },
  {
@@ -2367,6 +2796,87 @@
    "🧥": "jas",
    "🧀": "kaas",
    "🍅": "tomaat"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "bb13",
+  "nr": "Breinbreker #13",
+  "niveau": "moeilijk",
+  "raster": [
+   "🥛",
+   "📄",
+   "🪵",
+   "🥚",
+   "🧤",
+   "🌰",
+   "👞",
+   "🥩",
+   "🐣",
+   "🧥",
+   "🍗",
+   "🪶",
+   "🧀",
+   "🍁",
+   "🧦",
+   "🧣"
+  ],
+  "groepen": [
+   [
+    "Komt van de kip",
+    [
+     "🥚",
+     "🍗",
+     "🪶",
+     "🐣"
+    ]
+   ],
+   [
+    "Komt van een boom",
+    [
+     "📄",
+     "🍁",
+     "🌰",
+     "🪵"
+    ]
+   ],
+   [
+    "Komt van de koe",
+    [
+     "🥛",
+     "🥩",
+     "👞",
+     "🧀"
+    ]
+   ],
+   [
+    "Kan van wol zijn",
+    [
+     "🧦",
+     "🧣",
+     "🧤",
+     "🧥"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🥚": "ei",
+   "🍗": "kippenpoot",
+   "🪶": "veer",
+   "🐣": "kuiken",
+   "📄": "papier",
+   "🍁": "blad",
+   "🌰": "kastanje",
+   "🪵": "hout",
+   "🥛": "melk",
+   "🥩": "biefstuk",
+   "👞": "schoen",
+   "🧀": "kaas",
+   "🧦": "sok",
+   "🧣": "sjaal",
+   "🧤": "wanten",
+   "🧥": "jas"
   }
  },
  {
@@ -2446,6 +2956,87 @@
    "🌭": "worst",
    "🐿️": "eekhoorn",
    "🍒": "kersen"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-23",
+  "id": "bb14",
+  "nr": "Breinbreker #14",
+  "niveau": "moeilijk",
+  "raster": [
+   "🐪",
+   "🦔",
+   "🎡",
+   "🚲",
+   "🌵",
+   "🐎",
+   "📌",
+   "🦎",
+   "🌹",
+   "🎠",
+   "🦂",
+   "🏍️",
+   "🍭",
+   "🚗",
+   "🎈",
+   "🪡"
+  ],
+  "groepen": [
+   [
+    "Op de kermis",
+    [
+     "🎡",
+     "🍭",
+     "🚗",
+     "🎈"
+    ]
+   ],
+   [
+    "Kan prikken",
+    [
+     "🪡",
+     "📌",
+     "🦔",
+     "🌹"
+    ]
+   ],
+   [
+    "Heeft een zadel",
+    [
+     "🚲",
+     "🐎",
+     "🏍️",
+     "🎠"
+    ]
+   ],
+   [
+    "Kan lang zonder water",
+    [
+     "🐪",
+     "🌵",
+     "🦂",
+     "🦎"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🎡": "reuzenrad",
+   "🍭": "lolly",
+   "🚗": "botsauto",
+   "🎈": "ballon",
+   "🪡": "naald",
+   "📌": "punaise",
+   "🦔": "egel",
+   "🌹": "roos",
+   "🚲": "fiets",
+   "🐎": "paard",
+   "🏍️": "motor",
+   "🎠": "draaimolen",
+   "🐪": "kameel",
+   "🌵": "cactus",
+   "🦂": "schorpioen",
+   "🦎": "hagedis"
   }
  },
  {
@@ -2525,6 +3116,87 @@
    "🍷": "glas",
    "🍕": "pizza",
    "🥄": "lepel"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "bb15",
+  "nr": "Breinbreker #15",
+  "niveau": "moeilijk",
+  "raster": [
+   "🐬",
+   "🏀",
+   "🧶",
+   "🐋",
+   "🪚",
+   "🪙",
+   "🎳",
+   "🔪",
+   "🦀",
+   "✂️",
+   "🍴",
+   "🦈",
+   "🪒",
+   "🐙",
+   "🪓",
+   "⚙️"
+  ],
+  "groepen": [
+   [
+    "Kan snijden",
+    [
+     "✂️",
+     "🔪",
+     "🪒",
+     "🪓"
+    ]
+   ],
+   [
+    "Kan rollen",
+    [
+     "🏀",
+     "🧶",
+     "🎳",
+     "🪙"
+    ]
+   ],
+   [
+    "In zee, maar geen vis",
+    [
+     "🐬",
+     "🐙",
+     "🦀",
+     "🐋"
+    ]
+   ],
+   [
+    "Heeft tandjes",
+    [
+     "🪚",
+     "🦈",
+     "⚙️",
+     "🍴"
+    ]
+   ]
+  ],
+  "woorden": {
+   "✂️": "schaar",
+   "🔪": "mes",
+   "🪒": "scheermes",
+   "🪓": "bijl",
+   "🏀": "basketbal",
+   "🧶": "bol wol",
+   "🎳": "bowling",
+   "🪙": "munt",
+   "🐬": "dolfijn",
+   "🐙": "octopus",
+   "🦀": "krab",
+   "🐋": "walvis",
+   "🪚": "zaag",
+   "🦈": "haai",
+   "⚙️": "radertje",
+   "🍴": "vork"
   }
  },
  {
@@ -2604,6 +3276,87 @@
    "🐩": "poedel",
    "🗓️": "kalender",
    "🐇": "konijn"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-25",
+  "id": "bb16",
+  "nr": "Breinbreker #16",
+  "niveau": "moeilijk",
+  "raster": [
+   "🥁",
+   "🛁",
+   "🔥",
+   "🍮",
+   "🌶️",
+   "🍲",
+   "⛄",
+   "🧈",
+   "🕯️",
+   "🍛",
+   "🥛",
+   "🥣",
+   "🍨",
+   "☀️",
+   "📄",
+   "🍫"
+  ],
+  "groepen": [
+   [
+    "Word je warm van",
+    [
+     "🔥",
+     "🛁",
+     "🌶️",
+     "☀️"
+    ]
+   ],
+   [
+    "Kan smelten",
+    [
+     "⛄",
+     "🍫",
+     "🕯️",
+     "🧈"
+    ]
+   ],
+   [
+    "Eet je met een lepel",
+    [
+     "🥣",
+     "🍲",
+     "🍨",
+     "🍛"
+    ]
+   ],
+   [
+    "Heeft een vel",
+    [
+     "📄",
+     "🥁",
+     "🥛",
+     "🍮"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🔥": "vuur",
+   "🛁": "bad",
+   "🌶️": "peper",
+   "☀️": "zon",
+   "⛄": "sneeuwpop",
+   "🍫": "chocola",
+   "🕯️": "kaars",
+   "🧈": "boter",
+   "🥣": "pap",
+   "🍲": "soep",
+   "🍨": "ijscoupe",
+   "🍛": "curry",
+   "📄": "papier",
+   "🥁": "trommel",
+   "🥛": "melk",
+   "🍮": "pudding"
   }
  },
  {
@@ -2683,6 +3436,167 @@
    "🦌": "rendier",
    "🍪": "koekje",
    "🐂": "os"
+  },
+  "niveau": "makkelijk"
+ },
+ {
+  "datum": "2026-12-26",
+  "id": "bb17",
+  "nr": "Breinbreker #17",
+  "niveau": "moeilijk",
+  "raster": [
+   "🧳",
+   "☂️",
+   "🐭",
+   "🗺️",
+   "⏰",
+   "🐥",
+   "🦆",
+   "🎟️",
+   "💻",
+   "📖",
+   "🚪",
+   "🕶️",
+   "🧴",
+   "💡",
+   "💼",
+   "👓"
+  ],
+  "groepen": [
+   [
+    "Ligt op je nachtkastje",
+    [
+     "⏰",
+     "📖",
+     "👓",
+     "💡"
+    ]
+   ],
+   [
+    "Gaat mee op reis",
+    [
+     "🗺️",
+     "🎟️",
+     "🧴",
+     "🕶️"
+    ]
+   ],
+   [
+    "Kun je dichtklappen",
+    [
+     "💻",
+     "☂️",
+     "🧳",
+     "💼"
+    ]
+   ],
+   [
+    "Kan piepen",
+    [
+     "🐭",
+     "🚪",
+     "🐥",
+     "🦆"
+    ]
+   ]
+  ],
+  "woorden": {
+   "⏰": "wekker",
+   "📖": "boek",
+   "👓": "bril",
+   "💡": "lampje",
+   "🗺️": "kaart",
+   "🎟️": "ticket",
+   "🧴": "zonnecrème",
+   "🕶️": "zonnebril",
+   "💻": "laptop",
+   "☂️": "paraplu",
+   "🧳": "koffer",
+   "💼": "aktetas",
+   "🐭": "muis",
+   "🚪": "deur",
+   "🐥": "kuiken",
+   "🦆": "badeend"
+  }
+ },
+ {
+  "datum": "2026-12-27",
+  "id": "nr53",
+  "nr": "#53",
+  "niveau": "makkelijk",
+  "raster": [
+   "🐿️",
+   "🐗",
+   "🦭",
+   "🐟",
+   "🐊",
+   "🐸",
+   "🎻",
+   "🍝",
+   "🎸",
+   "🎺",
+   "🦊",
+   "🎹",
+   "🥗",
+   "🌮",
+   "🦌",
+   "🥔"
+  ],
+  "groepen": [
+   [
+    "Woont in het bos",
+    [
+     "🦊",
+     "🦌",
+     "🐗",
+     "🐿️"
+    ]
+   ],
+   [
+    "Eet je als avondeten",
+    [
+     "🍝",
+     "🥗",
+     "🌮",
+     "🥔"
+    ]
+   ],
+   [
+    "Kan zwemmen",
+    [
+     "🐟",
+     "🐸",
+     "🦭",
+     "🐊"
+    ]
+   ],
+   [
+    "Kun je op spelen",
+    [
+     "🎸",
+     "🎹",
+     "🎻",
+     "🎺"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🦊": "vos",
+   "🦌": "hert",
+   "🐗": "zwijn",
+   "🐿️": "eekhoorn",
+   "🍝": "spaghetti",
+   "🥗": "salade",
+   "🌮": "taco",
+   "🥔": "aardappel",
+   "🐟": "vis",
+   "🐸": "kikker",
+   "🦭": "zeehond",
+   "🐊": "krokodil",
+   "🎸": "gitaar",
+   "🎹": "piano",
+   "🎻": "viool",
+   "🎺": "trompet"
   }
  },
  {
@@ -2762,6 +3676,7 @@
    "👟": "veters",
    "➖": "min",
    "🎈": "ballon"
-  }
+  },
+  "niveau": "moeilijk"
  }
 ]

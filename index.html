@@ -77,6 +77,12 @@ a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset
 .arch button.done{background:var(--g);border-color:var(--g);color:var(--tink)}
 .arch button.cur{background:#fff;color:var(--tink)}
 .how{color:var(--soft);font-size:15px}.how p{margin:6px 0}
+.niv{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--panel);border-radius:999px;padding:5px;margin:0 0 12px}
+.niv[hidden]{display:none}
+.niv button{border:0;min-height:42px;padding:0 10px}
+.niv button.aan{background:#fff;color:var(--tink)}
+.niv button.aan.m{background:var(--p);color:#fff}
+.niv button .ok{font-size:13px}
 .note{font-size:13px;color:var(--soft);text-align:center;margin-top:20px}
 @keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
 @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
@@ -90,6 +96,7 @@ a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset
   <div><h1>Groep<span>ix</span></h1><div class="sub" id="datum"></div></div></div>
   <div class="badge" id="nummer"></div>
 </header>
+<div class="niv" id="niv" hidden role="tablist" aria-label="Kies je puzzel"><button id="nivM" role="tab">🙂 Makkelijk</button><button id="nivH" role="tab" class="m">🔥 Moeilijk</button></div>
 <div class="found" id="found"></div>
 <div class="grid" id="grid" role="group" aria-label="Puzzel"></div>
 <div class="lives" id="lives" aria-label="Fouten over"></div>
@@ -101,6 +108,7 @@ a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset
   <h2 id="uitkop"></h2>
   <div class="grid-res" id="res"></div>
   <div class="btns" style="justify-content:flex-start"><button class="main" id="deelnu">Deel met vrienden 📲</button><a class="yt" id="wa" style="background:#25D366" href="https://wa.me/" target="_blank" rel="noopener">💬 WhatsApp</a><button id="deel">Kopieer</button><a class="yt" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ Bekijk de video op YouTube</a></div>
+  <div class="btns" style="justify-content:flex-start;margin-top:10px"><button id="ander" hidden></button></div>
   <div class="stats"><div><b id="sGesp">0</b><span>gespeeld</span></div><div><b id="sReeks">0</b><span>dagen op rij</span></div><div><b id="sFout">0</b><span>zonder fouten</span></div></div>
   <div class="sub" id="aftel"></div>
 </div>
@@ -113,7 +121,7 @@ a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset
   <p>Groepix is een gratis Nederlandse plaatjespuzzel, een beetje zoals Connections van de New York Times, maar dan met plaatjes. Leuk voor kinderen vanaf een jaar of 8, voor ouders, opa's en oma's, en voor in de klas.</p>
   <p>Vind 4 groepen van 4 plaatjes die iets gemeen hebben. Kies 4 plaatjes en druk op Controleer.</p>
   <p>🟡 geel is de makkelijkste groep, 🩷 roze de lastigste, maar wel logisch. Je mag 4 fouten maken.</p>
-  <p>Elke dag een nieuwe puzzel. Deel je kleuren met vrienden en kijk wie het best scoort!</p>
+  <p>Elke dag twee nieuwe puzzels: een <b>makkelijke</b> 🙂, fijn voor kinderen en in de klas, en een <b>moeilijke</b> 🔥 voor wie een echte uitdaging wil. Deel je kleuren met vrienden en kijk wie het best scoort!</p>
   <p>📱 Zet Groepix op je beginscherm: op iPhone via Deel-knop → <i>Zet op beginscherm</i>, op Android via het menu → <i>App installeren</i> of <i>Toevoegen aan startscherm</i>.</p>
 </div>
 <div class="card" style="text-align:center"><h2>Voor in de klas 🍎</h2><p class="how" style="margin:6px 0 12px">Gratis werkbladen met Groepix-puzzels om te printen, met antwoorden.</p><a class="yt" style="background:var(--y);color:var(--tink)" href="/werkbladen/">Naar de werkbladen</a></div>
@@ -144,9 +152,17 @@ function laad(i){
   over=[...pz.raster];
   const s=opslag[pz.id];
   if(s){pogingen=s.pogingen;gevonden=s.gevonden;over=pz.raster.filter(e=>!gevonden.some(g=>pz.groepen[g].emoji.includes(e)));klaar=s.klaar}
-  $('nummer').textContent=pz.nr;$('datum').textContent=(i===vandaag?'Puzzel van vandaag · ':'')+fmt(i);
+  $('nummer').textContent=pz.nr;$('datum').textContent=(pz.datum===PUZ[vandaag].datum?(pz.niveau==='moeilijk'?'Moeilijke puzzel van vandaag · ':'Puzzel van vandaag · '):'')+fmt(i);
+  const zus=zusje(i);$('niv').hidden=zus<0;
+  if(zus>=0){const m=pz.niveau==='moeilijk';const iM=m?zus:i,iH=m?i:zus;
+    $('nivM').className=m?'':'aan';$('nivH').className='m'+(m?' aan':'');$('nivM').dataset.i=iM;$('nivH').dataset.i=iH;
+    $('nivM').setAttribute('aria-selected',!m);$('nivH').setAttribute('aria-selected',m);
+    $('nivM').innerHTML='🙂 Makkelijk'+(opslag[PUZ[iM].id]&&opslag[PUZ[iM].id].klaar?' <span class="ok">✓</span>':'');
+    $('nivH').innerHTML='🔥 Moeilijk'+(opslag[PUZ[iH].id]&&opslag[PUZ[iH].id].klaar?' <span class="ok">✓</span>':'')}
+  try{localStorage.setItem('groepix-niveau',pz.niveau)}catch(e){}
   $('msg').textContent='';teken();archief();if(klaar)einde(false);else $('uitslag').hidden=true;
 }
+function zusje(i){const d=PUZ[i].datum;return PUZ.findIndex((p,j)=>j!==i&&p.datum===d)}
 function fouten(){return pogingen.filter(p=>!p.goed).length}
 function teken(){
   $('found').innerHTML=gevonden.map(g=>{const gr=pz.groepen[g];return `<div class="row" style="background:${KLEUR[g]}"><b>${esc(gr.naam)}</b><div class="es">${gr.emoji.map(e=>`<span>${e} ${esc(pz.w[e])}</span>`).join('')}</div></div>`}).join('');
@@ -171,7 +187,7 @@ function check(){
   teken();if(klaar)einde(true);
 }
 function uitslagTekst(){
-  return `Groepix ${pz.nr}\n`+pogingen.map(p=>p.kleuren.map(k=>VAK[k]).join('')).join('\n')+`\nLukt het jou beter? 😏 Speel mee: groepix.nl`;
+  return `Groepix ${pz.nr} ${pz.niveau==='moeilijk'?'🔥':'🙂'}\n`+pogingen.map(p=>p.kleuren.map(k=>VAK[k]).join('')).join('\n')+`\nLukt het jou beter? 😏 Speel mee: groepix.nl`;
 }
 function einde(nu){
   const gew=fouten()<4;
@@ -179,16 +195,21 @@ function einde(nu){
   $('res').textContent=pogingen.map(p=>p.kleuren.map(k=>VAK[k]).join('')).join('\n');$('res').style.whiteSpace='pre';
   const ds=Object.values(opslag).filter(s=>s.klaar);
   $('sGesp').textContent=ds.length;$('sFout').textContent=ds.filter(s=>s.gewonnen&&s.pogingen.every(p=>p.goed)).length;
-  let r=0;for(let i=vandaag;i>=0;i--){const s=opslag[PUZ[i].id];if(s&&s.gewonnen)r++;else if(i!==vandaag)break;else if(!s)continue;else break}
-  $('sReeks').textContent=r;
+  const dagen=[...new Set(PUZ.map(p=>p.datum))].reverse();let r=0;
+  dagen.forEach((d,k)=>{if(r<0)return;const ps=PUZ.filter(p=>p.datum===d).map(p=>opslag[p.id]);
+    if(ps.some(x=>x&&x.gewonnen))r++;else if(k===0&&!ps.some(x=>x&&x.klaar))return;else r=-r-1});
+  $('sReeks').textContent=r<0?-r-1:r;
+  const z=zusje(dag);const zs=z>=0&&opslag[PUZ[z].id];
+  $('ander').hidden=z<0||(zs&&zs.klaar);
+  if(z>=0){$('ander').className=PUZ[z].niveau==='moeilijk'?'main':'';$('ander').textContent=PUZ[z].niveau==='moeilijk'?'Durf je de moeilijke aan? 🔥':'Speel ook de makkelijke 🙂'}
   $('uitslag').hidden=false;if(nu)$('uitslag').scrollIntoView({behavior:'smooth',block:'start'});aftel();archief();
 }
 function aftel(){
   const n=new Date(),m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1),s=Math.max(0,(m-n)/1000|0);
-  $('aftel').textContent=`Nieuwe puzzel over ${s/3600|0} uur en ${(s%3600)/60|0} minuten`;
+  $('aftel').textContent=`Nieuwe puzzels over ${s/3600|0} uur en ${(s%3600)/60|0} minuten`;
 }
 function archief(){
-  $('arch').innerHTML=PUZ.slice(0,vandaag+1).map((p,i)=>({p,i})).reverse().map(({p,i})=>`<button data-i="${i}" class="${i===dag?'cur':opslag[p.id]&&opslag[p.id].klaar?'done':''}">${esc(kort(i))} · ${esc(p.nr)}</button>`).join('');
+  $('arch').innerHTML=PUZ.map((p,i)=>({p,i})).reverse().map(({p,i})=>`<button data-i="${i}" class="${i===dag?'cur':opslag[p.id]&&opslag[p.id].klaar?'done':''}">${esc(kort(i))} · ${p.niveau==='moeilijk'?'🔥':'🙂'} ${esc(p.nr)}</button>`).join('');
 }
 $('grid').addEventListener('click',ev=>{const b=ev.target.closest('.t');if(!b||klaar)return;const e=b.dataset.e;
   if(sel.includes(e))sel=sel.filter(x=>x!==e);else if(sel.length<4)sel.push(e);$('msg').textContent='';teken()});
@@ -201,12 +222,17 @@ $('deelnu').addEventListener('click',async()=>{const t=uitslagTekst().replace('g
 $('wa').addEventListener('click',ev=>{ev.preventDefault();window.open('https://wa.me/?text='+encodeURIComponent(uitslagTekst().replace('groepix.nl','https://groepix.nl')),'_blank','noopener')});
 if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{})}
 $('deel').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(uitslagTekst());$('deel').textContent='Gekopieerd! Plak hem in de app 📋'}catch(e){$('deel').textContent='Kopiëren lukte niet';$('res').textContent=uitslagTekst()}});
+['nivM','nivH'].forEach(k=>$(k).addEventListener('click',()=>{const i=+$(k).dataset.i;if(i!==dag)laad(i)}));
+$('ander').addEventListener('click',()=>{const z=zusje(dag);if(z>=0){laad(z);window.scrollTo({top:0,behavior:'smooth'})}});
 $('arch').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){laad(+b.dataset.i);window.scrollTo({top:0,behavior:'smooth'})}});
 setInterval(aftel,30000);
 fetch('puzzels.json',{cache:'no-cache'}).then(r=>r.json()).then(lijst=>{
-  PUZ=lijst.filter(p=>p.datum<=vandaagStr).map(p=>{const w=p.woorden;return{id:p.id,nr:p.nr,datum:p.datum,raster:p.raster,groepen:p.groepen.map(([n,e])=>({naam:n,emoji:e})),w}});
+  PUZ=lijst.filter(p=>p.datum<=vandaagStr).map(p=>{const w=p.woorden;return{id:p.id,nr:p.nr,datum:p.datum,niveau:p.niveau||(/^Breinbreker/.test(p.nr)?'moeilijk':'makkelijk'),raster:p.raster,groepen:p.groepen.map(([n,e])=>({naam:n,emoji:e})),w}});
+  PUZ.sort((a,b)=>a.datum<b.datum?-1:a.datum>b.datum?1:(a.niveau==='makkelijk'?-1:1));
   if(!PUZ.length){$('msg').textContent='De eerste puzzel komt eraan!';return}
-  vandaag=PUZ.length-1;laad(vandaag);
+  const laatste=PUZ[PUZ.length-1].datum;vandaag=PUZ.findIndex(p=>p.datum===laatste);
+  let voorkeur='makkelijk';try{voorkeur=localStorage.getItem('groepix-niveau')||'makkelijk'}catch(e){}
+  const z=zusje(vandaag);laad(z>=0&&PUZ[vandaag].niveau!==voorkeur?z:vandaag);
 }).catch(()=>{$('msg').textContent='De puzzel kon niet geladen worden. Probeer het later nog eens.'});
 }
 </script>
