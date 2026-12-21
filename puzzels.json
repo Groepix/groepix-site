@@ -3678,5 +3678,1125 @@
    "🎈": "ballon"
   },
   "niveau": "moeilijk"
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "nr54",
+  "nr": "#54",
+  "niveau": "makkelijk",
+  "raster": [
+   "👁️",
+   "🫖",
+   "📐",
+   "👃",
+   "👂",
+   "🌋",
+   "📏",
+   "🛳️",
+   "☕",
+   "⛵",
+   "👄",
+   "🎒",
+   "🚤",
+   "⛴️",
+   "🌶️",
+   "✏️"
+  ],
+  "groepen": [
+   [
+    "Varen op het water",
+    [
+     "⛵",
+     "🚤",
+     "🛳️",
+     "⛴️"
+    ]
+   ],
+   [
+    "Zit op je gezicht",
+    [
+     "👃",
+     "👂",
+     "👄",
+     "👁️"
+    ]
+   ],
+   [
+    "Neem je mee naar school",
+    [
+     "🎒",
+     "📏",
+     "✏️",
+     "📐"
+    ]
+   ],
+   [
+    "Is heet",
+    [
+     "☕",
+     "🌋",
+     "🌶️",
+     "🫖"
+    ]
+   ]
+  ],
+  "woorden": {
+   "👁️": "oog",
+   "🫖": "theepot",
+   "📐": "driehoek",
+   "👃": "neus",
+   "👂": "oor",
+   "🌋": "vulkaan",
+   "📏": "liniaal",
+   "🛳️": "schip",
+   "☕": "koffie",
+   "⛵": "zeilboot",
+   "👄": "mond",
+   "🎒": "rugzak",
+   "🚤": "speedboot",
+   "⛴️": "veerboot",
+   "🌶️": "peper",
+   "✏️": "potlood"
+  }
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "bb18",
+  "nr": "Breinbreker #18",
+  "niveau": "moeilijk",
+  "raster": [
+   "💪",
+   "📮",
+   "🧢",
+   "🧽",
+   "❤️",
+   "🥜",
+   "🎻",
+   "🎷",
+   "🥁",
+   "🦞",
+   "🏹",
+   "🍋",
+   "🥥",
+   "🍊",
+   "🧃",
+   "🥚"
+  ],
+  "groepen": [
+   [
+    "Kun je uitknijpen",
+    [
+     "🍋",
+     "🍊",
+     "🧽",
+     "🧃"
+    ]
+   ],
+   [
+    "Kun je kraken",
+    [
+     "🥚",
+     "🥥",
+     "🥜",
+     "🦞"
+    ]
+   ],
+   [
+    "Kun je spannen",
+    [
+     "🏹",
+     "🥁",
+     "💪",
+     "🎻"
+    ]
+   ],
+   [
+    "Heeft een klep",
+    [
+     "🧢",
+     "📮",
+     "🎷",
+     "❤️"
+    ]
+   ]
+  ],
+  "woorden": {
+   "💪": "spieren",
+   "📮": "brievenbus",
+   "🧢": "pet",
+   "🧽": "spons",
+   "❤️": "hart",
+   "🥜": "pinda",
+   "🎻": "viool",
+   "🎷": "saxofoon",
+   "🥁": "trommel",
+   "🦞": "kreeft",
+   "🏹": "boog",
+   "🍋": "citroen",
+   "🥥": "kokosnoot",
+   "🍊": "mandarijn",
+   "🧃": "sapje",
+   "🥚": "ei"
+  }
+ },
+ {
+  "datum": "2026-12-29",
+  "id": "nr55",
+  "nr": "#55",
+  "niveau": "makkelijk",
+  "raster": [
+   "🍇",
+   "📺",
+   "🌊",
+   "📷",
+   "🍓",
+   "🌧️",
+   "🫐",
+   "🫑",
+   "🥒",
+   "🔦",
+   "📻",
+   "🍒",
+   "🍆",
+   "🚿",
+   "💦",
+   "🥦"
+  ],
+  "groepen": [
+   [
+    "Klein fruit",
+    [
+     "🍇",
+     "🍓",
+     "🫐",
+     "🍒"
+    ]
+   ],
+   [
+    "Groeit in de moestuin",
+    [
+     "🥦",
+     "🥒",
+     "🍆",
+     "🫑"
+    ]
+   ],
+   [
+    "Kun je aanzetten",
+    [
+     "📺",
+     "📻",
+     "🔦",
+     "📷"
+    ]
+   ],
+   [
+    "Maakt je nat",
+    [
+     "🌧️",
+     "🌊",
+     "💦",
+     "🚿"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🍇": "druiven",
+   "📺": "tv",
+   "🌊": "golf",
+   "📷": "camera",
+   "🍓": "aardbei",
+   "🌧️": "regen",
+   "🫐": "bosbessen",
+   "🫑": "paprika",
+   "🥒": "komkommer",
+   "🔦": "zaklamp",
+   "📻": "radio",
+   "🍒": "kersen",
+   "🍆": "aubergine",
+   "🚿": "douche",
+   "💦": "spetters",
+   "🥦": "broccoli"
+  }
+ },
+ {
+  "datum": "2026-12-29",
+  "id": "bb19",
+  "nr": "Breinbreker #19",
+  "niveau": "moeilijk",
+  "raster": [
+   "🚗",
+   "🦟",
+   "🐝",
+   "⚽",
+   "🪙",
+   "🖼️",
+   "🚲",
+   "🎺",
+   "🥂",
+   "🪞",
+   "📱",
+   "🔑",
+   "🛎️",
+   "🧥",
+   "🪰",
+   "☎️"
+  ],
+  "groepen": [
+   [
+    "Kan zoemen",
+    [
+     "🐝",
+     "🦟",
+     "🪰",
+     "📱"
+    ]
+   ],
+   [
+    "Kan rinkelen",
+    [
+     "🛎️",
+     "🔑",
+     "🪙",
+     "🥂"
+    ]
+   ],
+   [
+    "Kun je ophangen",
+    [
+     "☎️",
+     "🖼️",
+     "🪞",
+     "🧥"
+    ]
+   ],
+   [
+    "Heeft een ventiel",
+    [
+     "🚲",
+     "⚽",
+     "🎺",
+     "🚗"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🚗": "auto",
+   "🦟": "mug",
+   "🐝": "bij",
+   "⚽": "voetbal",
+   "🪙": "munten",
+   "🖼️": "schilderij",
+   "🚲": "fiets",
+   "🎺": "trompet",
+   "🥂": "glazen",
+   "🪞": "spiegel",
+   "📱": "mobiel",
+   "🔑": "sleutels",
+   "🛎️": "bel",
+   "🧥": "jas",
+   "🪰": "vlieg",
+   "☎️": "telefoon"
+  }
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "nr56",
+  "nr": "#56",
+  "niveau": "makkelijk",
+  "raster": [
+   "🥽",
+   "🐆",
+   "🥾",
+   "🪟",
+   "🦓",
+   "🔭",
+   "🩴",
+   "👠",
+   "⛰️",
+   "🦛",
+   "🗼",
+   "🦒",
+   "👡",
+   "🪜",
+   "🌳",
+   "🔬"
+  ],
+  "groepen": [
+   [
+    "Leeft in Afrika",
+    [
+     "🦒",
+     "🦓",
+     "🦛",
+     "🐆"
+    ]
+   ],
+   [
+    "Soorten schoenen",
+    [
+     "👠",
+     "🥾",
+     "👡",
+     "🩴"
+    ]
+   ],
+   [
+    "Kun je op klimmen",
+    [
+     "🪜",
+     "🌳",
+     "⛰️",
+     "🗼"
+    ]
+   ],
+   [
+    "Kun je doorheen kijken",
+    [
+     "🔭",
+     "🔬",
+     "🪟",
+     "🥽"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🥽": "duikbril",
+   "🐆": "luipaard",
+   "🥾": "laars",
+   "🪟": "raam",
+   "🦓": "zebra",
+   "🔭": "telescoop",
+   "🩴": "slipper",
+   "👠": "hakken",
+   "⛰️": "berg",
+   "🦛": "nijlpaard",
+   "🗼": "toren",
+   "🦒": "giraf",
+   "👡": "sandaal",
+   "🪜": "ladder",
+   "🌳": "boom",
+   "🔬": "microscoop"
+  }
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "bb20",
+  "nr": "Breinbreker #20",
+  "niveau": "moeilijk",
+  "raster": [
+   "🎫",
+   "🧸",
+   "🔩",
+   "✉️",
+   "🕰️",
+   "🧻",
+   "⌚",
+   "⛓️",
+   "⛺",
+   "📰",
+   "🪁",
+   "⏲️",
+   "⏱️",
+   "⚓",
+   "🧲",
+   "🏳️"
+  ],
+  "groepen": [
+   [
+    "Heeft een wijzer",
+    [
+     "⌚",
+     "⏲️",
+     "⏱️",
+     "🕰️"
+    ]
+   ],
+   [
+    "Is van papier",
+    [
+     "🧻",
+     "📰",
+     "✉️",
+     "🎫"
+    ]
+   ],
+   [
+    "Is van stof",
+    [
+     "🏳️",
+     "⛺",
+     "🪁",
+     "🧸"
+    ]
+   ],
+   [
+    "Is van metaal",
+    [
+     "⚓",
+     "🧲",
+     "🔩",
+     "⛓️"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🎫": "kaartje",
+   "🧸": "knuffel",
+   "🔩": "bout",
+   "✉️": "brief",
+   "🕰️": "pendule",
+   "🧻": "wc-rol",
+   "⌚": "horloge",
+   "⛓️": "ketting",
+   "⛺": "tent",
+   "📰": "krant",
+   "🪁": "vlieger",
+   "⏲️": "kookwekker",
+   "⏱️": "stopwatch",
+   "⚓": "anker",
+   "🧲": "magneet",
+   "🏳️": "vlag"
+  }
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "nr57",
+  "nr": "#57",
+  "niveau": "makkelijk",
+  "raster": [
+   "🩹",
+   "🌱",
+   "🍭",
+   "🍀",
+   "🕸️",
+   "🌿",
+   "🛋️",
+   "🛵",
+   "🚕",
+   "🪴",
+   "🚛",
+   "🍯",
+   "🌴",
+   "🕯️",
+   "🪑",
+   "🚌"
+  ],
+  "groepen": [
+   [
+    "Voertuigen",
+    [
+     "🚌",
+     "🚕",
+     "🚛",
+     "🛵"
+    ]
+   ],
+   [
+    "Planten",
+    [
+     "🌱",
+     "🌿",
+     "🍀",
+     "🌴"
+    ]
+   ],
+   [
+    "Staat in de woonkamer",
+    [
+     "🛋️",
+     "🪴",
+     "🪑",
+     "🕯️"
+    ]
+   ],
+   [
+    "Is plakkerig",
+    [
+     "🍯",
+     "🩹",
+     "🍭",
+     "🕸️"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🩹": "pleister",
+   "🌱": "kiempje",
+   "🍭": "lolly",
+   "🍀": "klaver",
+   "🕸️": "spinnenweb",
+   "🌿": "kruiden",
+   "🛋️": "bank",
+   "🛵": "scooter",
+   "🚕": "taxi",
+   "🪴": "potplant",
+   "🚛": "vrachtauto",
+   "🍯": "honing",
+   "🌴": "palmboom",
+   "🕯️": "kaars",
+   "🪑": "stoel",
+   "🚌": "bus"
+  }
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "bb21",
+  "nr": "Breinbreker #21",
+  "niveau": "moeilijk",
+  "raster": [
+   "🍦",
+   "🧨",
+   "💣",
+   "🤿",
+   "🕯️",
+   "🍾",
+   "🎻",
+   "🃏",
+   "🥤",
+   "⏳",
+   "🧼",
+   "🍔",
+   "🥞",
+   "🪔",
+   "🐏",
+   "🐷"
+  ],
+  "groepen": [
+   [
+    "Kun je omdraaien",
+    [
+     "⏳",
+     "🥞",
+     "🃏",
+     "🍔"
+    ]
+   ],
+   [
+    "Maakt bubbels",
+    [
+     "🍾",
+     "🧼",
+     "🥤",
+     "🤿"
+    ]
+   ],
+   [
+    "Heeft een krul",
+    [
+     "🐷",
+     "🐏",
+     "🎻",
+     "🍦"
+    ]
+   ],
+   [
+    "Heeft een lont",
+    [
+     "🧨",
+     "💣",
+     "🕯️",
+     "🪔"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🍦": "softijs",
+   "🧨": "rotje",
+   "💣": "bom",
+   "🤿": "duikbril",
+   "🕯️": "kaars",
+   "🍾": "champagne",
+   "🎻": "viool",
+   "🃏": "kaart",
+   "🥤": "frisdrank",
+   "⏳": "zandloper",
+   "🧼": "zeep",
+   "🍔": "hamburger",
+   "🥞": "pannenkoek",
+   "🪔": "olielamp",
+   "🐏": "ram",
+   "🐷": "varken"
+  }
+ },
+ {
+  "datum": "2027-01-01",
+  "id": "nr58",
+  "nr": "#58",
+  "niveau": "makkelijk",
+  "raster": [
+   "🏠",
+   "🐛",
+   "🦐",
+   "🌈",
+   "🐳",
+   "🌙",
+   "🐌",
+   "☁️",
+   "🪱",
+   "🦑",
+   "✈️",
+   "🌂",
+   "🧥",
+   "⛺",
+   "🐡",
+   "🐜"
+  ],
+  "groepen": [
+   [
+    "Zeedieren",
+    [
+     "🐳",
+     "🦑",
+     "🦐",
+     "🐡"
+    ]
+   ],
+   [
+    "Kruipt door de tuin",
+    [
+     "🐌",
+     "🐛",
+     "🐜",
+     "🪱"
+    ]
+   ],
+   [
+    "Zie je in de lucht",
+    [
+     "☁️",
+     "🌈",
+     "✈️",
+     "🌙"
+    ]
+   ],
+   [
+    "Houdt je droog",
+    [
+     "🌂",
+     "⛺",
+     "🧥",
+     "🏠"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🏠": "huis",
+   "🐛": "rups",
+   "🦐": "garnaal",
+   "🌈": "regenboog",
+   "🐳": "walvis",
+   "🌙": "maan",
+   "🐌": "slak",
+   "☁️": "wolk",
+   "🪱": "worm",
+   "🦑": "inktvis",
+   "✈️": "vliegtuig",
+   "🌂": "paraplu",
+   "🧥": "regenjas",
+   "⛺": "tent",
+   "🐡": "kogelvis",
+   "🐜": "mier"
+  }
+ },
+ {
+  "datum": "2027-01-01",
+  "id": "bb22",
+  "nr": "Breinbreker #22",
+  "niveau": "moeilijk",
+  "raster": [
+   "🧽",
+   "🐰",
+   "🕊️",
+   "🐠",
+   "🌾",
+   "🐔",
+   "🧂",
+   "🐶",
+   "🌶️",
+   "🦪",
+   "🍑",
+   "🐚",
+   "🌻",
+   "🐹",
+   "🎊",
+   "🍏"
+  ],
+  "groepen": [
+   [
+    "Woont in een hok",
+    [
+     "🐰",
+     "🐶",
+     "🕊️",
+     "🐹"
+    ]
+   ],
+   [
+    "Komt uit de zee",
+    [
+     "🐚",
+     "🦪",
+     "🧽",
+     "🐠"
+    ]
+   ],
+   [
+    "Kun je strooien",
+    [
+     "🎊",
+     "🌾",
+     "🌶️",
+     "🧂"
+    ]
+   ],
+   [
+    "Kun je plukken",
+    [
+     "🌻",
+     "🍏",
+     "🍑",
+     "🐔"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🧽": "spons",
+   "🐰": "konijn",
+   "🕊️": "duif",
+   "🐠": "visje",
+   "🌾": "graan",
+   "🐔": "kip",
+   "🧂": "zout",
+   "🐶": "hond",
+   "🌶️": "peper",
+   "🦪": "oester",
+   "🍑": "perzik",
+   "🐚": "schelp",
+   "🌻": "zonnebloem",
+   "🐹": "hamster",
+   "🎊": "confetti",
+   "🍏": "appel"
+  }
+ },
+ {
+  "datum": "2027-01-02",
+  "id": "nr59",
+  "nr": "#59",
+  "niveau": "makkelijk",
+  "raster": [
+   "👖",
+   "🧦",
+   "🔺",
+   "🔵",
+   "🛡️",
+   "🐉",
+   "🧄",
+   "🧅",
+   "👕",
+   "❤️",
+   "🥕",
+   "🥔",
+   "👑",
+   "⭐",
+   "🗡️",
+   "🧸"
+  ],
+  "groepen": [
+   [
+    "Vormen",
+    [
+     "🔺",
+     "⭐",
+     "❤️",
+     "🔵"
+    ]
+   ],
+   [
+    "Hoort bij een kasteel",
+    [
+     "👑",
+     "🗡️",
+     "🛡️",
+     "🐉"
+    ]
+   ],
+   [
+    "Oogst je uit de grond",
+    [
+     "🥕",
+     "🧅",
+     "🧄",
+     "🥔"
+    ]
+   ],
+   [
+    "Gaat in de wasmachine",
+    [
+     "👕",
+     "🧦",
+     "🧸",
+     "👖"
+    ]
+   ]
+  ],
+  "woorden": {
+   "👖": "broek",
+   "🧦": "sokken",
+   "🔺": "driehoek",
+   "🔵": "cirkel",
+   "🛡️": "schild",
+   "🐉": "draak",
+   "🧄": "knoflook",
+   "🧅": "ui",
+   "👕": "shirt",
+   "❤️": "hart",
+   "🥕": "wortel",
+   "🥔": "aardappel",
+   "👑": "kroon",
+   "⭐": "ster",
+   "🗡️": "zwaard",
+   "🧸": "knuffel"
+  }
+ },
+ {
+  "datum": "2027-01-02",
+  "id": "bb23",
+  "nr": "Breinbreker #23",
+  "niveau": "moeilijk",
+  "raster": [
+   "🚆",
+   "🦷",
+   "🥇",
+   "🚋",
+   "🚌",
+   "🪶",
+   "⛪",
+   "🔌",
+   "🏆",
+   "🚲",
+   "🚗",
+   "🛖",
+   "🎼",
+   "👞",
+   "🔒",
+   "🪟"
+  ],
+  "groepen": [
+   [
+    "Heeft een dak",
+    [
+     "⛪",
+     "🛖",
+     "🚌",
+     "🚋"
+    ]
+   ],
+   [
+    "Kun je poetsen",
+    [
+     "🪟",
+     "👞",
+     "🏆",
+     "🥇"
+    ]
+   ],
+   [
+    "Heeft een sleutel",
+    [
+     "🎼",
+     "🔒",
+     "🚲",
+     "🚗"
+    ]
+   ],
+   [
+    "Kan uitvallen",
+    [
+     "🦷",
+     "🚆",
+     "🔌",
+     "🪶"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🚆": "trein",
+   "🦷": "tand",
+   "🥇": "medaille",
+   "🚋": "tram",
+   "🚌": "bus",
+   "🪶": "veer",
+   "⛪": "kerk",
+   "🔌": "stroom",
+   "🏆": "beker",
+   "🚲": "fiets",
+   "🚗": "auto",
+   "🛖": "hut",
+   "🎼": "bladmuziek",
+   "👞": "schoen",
+   "🔒": "slot",
+   "🪟": "raam"
+  }
+ },
+ {
+  "datum": "2027-01-03",
+  "id": "nr60",
+  "nr": "#60",
+  "niveau": "makkelijk",
+  "raster": [
+   "🩱",
+   "🍧",
+   "⚡",
+   "🍰",
+   "🏎️",
+   "🍨",
+   "🛰️",
+   "🪐",
+   "🐎",
+   "👙",
+   "🛸",
+   "🍮",
+   "👒",
+   "🚄",
+   "🩳",
+   "🚀"
+  ],
+  "groepen": [
+   [
+    "Toetjes",
+    [
+     "🍨",
+     "🍰",
+     "🍮",
+     "🍧"
+    ]
+   ],
+   [
+    "Zweeft in het heelal",
+    [
+     "🚀",
+     "🛸",
+     "🪐",
+     "🛰️"
+    ]
+   ],
+   [
+    "Draag je als het warm is",
+    [
+     "👙",
+     "🩳",
+     "👒",
+     "🩱"
+    ]
+   ],
+   [
+    "Gaat heel snel",
+    [
+     "🏎️",
+     "🚄",
+     "🐎",
+     "⚡"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🩱": "badpak",
+   "🍧": "schaafijs",
+   "⚡": "bliksem",
+   "🍰": "taartje",
+   "🏎️": "raceauto",
+   "🍨": "ijsje",
+   "🛰️": "satelliet",
+   "🪐": "planeet",
+   "🐎": "renpaard",
+   "👙": "bikini",
+   "🛸": "ufo",
+   "🍮": "pudding",
+   "👒": "zonnehoed",
+   "🚄": "sneltrein",
+   "🩳": "short",
+   "🚀": "raket"
+  }
+ },
+ {
+  "datum": "2027-01-03",
+  "id": "bb24",
+  "nr": "Breinbreker #24",
+  "niveau": "moeilijk",
+  "raster": [
+   "🥧",
+   "🥚",
+   "🎿",
+   "🌰",
+   "🪨",
+   "🌽",
+   "🥓",
+   "🪣",
+   "⛸️",
+   "🛷",
+   "🌊",
+   "🍞",
+   "🏺",
+   "🥌",
+   "🧱",
+   "🍕"
+  ],
+  "groepen": [
+   [
+    "Glijdt",
+    [
+     "🛷",
+     "🎿",
+     "⛸️",
+     "🥌"
+    ]
+   ],
+   [
+    "Kun je roosteren",
+    [
+     "🍞",
+     "🌰",
+     "🌽",
+     "🥓"
+    ]
+   ],
+   [
+    "Heeft een bodem",
+    [
+     "🍕",
+     "🥧",
+     "🪣",
+     "🌊"
+    ]
+   ],
+   [
+    "Kun je beschilderen",
+    [
+     "🥚",
+     "🏺",
+     "🪨",
+     "🧱"
+    ]
+   ]
+  ],
+  "woorden": {
+   "🥧": "taart",
+   "🥚": "ei",
+   "🎿": "ski's",
+   "🌰": "kastanje",
+   "🪨": "steen",
+   "🌽": "maïs",
+   "🥓": "spek",
+   "🪣": "emmer",
+   "⛸️": "schaats",
+   "🛷": "slee",
+   "🌊": "zee",
+   "🍞": "brood",
+   "🏺": "vaas",
+   "🥌": "curling",
+   "🧱": "muur",
+   "🍕": "pizza"
+  }
  }
 ]
