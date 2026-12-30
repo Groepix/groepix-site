@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Groepix – Nederlandse plaatjespuzzel van de dag, zoals Connections</title>
 <meta name="description" content="Elke dag een gratis Nederlandse plaatjespuzzel: vind 4 groepen van 4, net als Connections. Een hersenkraker voor jong en oud, ook voor in de klas.">
 <meta name="google-site-verification" content="j2jRheUiwv-WWfbQ_eTRs2BUPpYR_RMoXEZqYjEEppM" />
@@ -33,70 +33,134 @@
 <style>
 /* VOICE: speels, warm, Nederlands; een spelletje voor de koffiepauze
    IDEA: de Groepix-video als speelbord: navy kast met witte tegels en vier kleurenbanen
-   PICTURE: het 4x4-bord zelf, groot bovenaan
    COLOUR and TYPE: navy #16213E, geel #FFD23F, groen #3BB273, blauw #4D9DE0, roze #E85D9A; Fredoka
-   LAYOUT: één kolom van max 560px, bord, knoppen, daarna uitslag en archief */
-:root{color-scheme:light dark;--bg:#16213E;--panel:#1E2C52;--ink:#fff;--soft:#C9D3EA;--tile:#fff;--tink:#16213E;
+   LAYOUT: het bord is de pagina. Uitleg, app en (op de telefoon) eerdere puzzels openen in een venster.
+           Computer: menu bovenaan, kalender aan de zijkant. Telefoon: menu als vaste balk onderaan. */
+:root{color-scheme:dark;--bg:#16213E;--panel:#22315C;--veld:#2E3F70;--ink:#fff;--soft:#C9D3EA;--tile:#fff;--tink:#16213E;
 --y:#FFD23F;--g:#3BB273;--b:#4D9DE0;--p:#E85D9A}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Fredoka,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:560px;margin:0 auto;padding:20px 14px 48px}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.5 Fredoka,system-ui,sans-serif;overflow-x:clip;background:linear-gradient(#24386F,#16213E 620px) no-repeat var(--bg)}
+.wrap{position:relative;max-width:1000px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) calc(96px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.deco{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.deco i{position:absolute;border-radius:26%;opacity:.9}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
 .brand{display:flex;align-items:center;gap:12px}
-.logo{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:44px;height:44px}.logo i{border-radius:7px}
+.logo{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:44px;height:44px;flex:none}.logo i{border-radius:7px}
 h1{margin:0;font-size:34px;line-height:1;font-weight:700}h1 span{color:var(--y)}
-.sub{color:var(--soft);font-size:14px;margin-top:2px}
-.badge{border:2px solid #fff;border-radius:999px;padding:5px 12px;font-weight:600;font-size:14px;text-align:center;flex:none;max-width:42%}
+.sub{color:var(--soft);font-size:14px}
+.spel,.zij{max-width:560px;margin-inline:auto}
+.kop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.kop h2{margin:0;font-size:19px;line-height:1.2}.kop .sub{line-height:1.3;margin-top:2px}
+.badge{border-radius:999px;background:var(--veld);padding:4px 12px;font-weight:600;font-size:14px;text-align:center;flex:none;max-width:42%}
 .found{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
 .row{border-radius:16px;padding:10px 14px;color:var(--tink);animation:pop .35s ease}
 .row b{display:block;font-size:17px}.row .es{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.t{appearance:none;border:0;background:var(--tile);color:var(--tink);border-radius:16px;aspect-ratio:1/1.05;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;font:inherit;padding:4px;transition:transform .12s,background .12s}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 8px}
+.t{appearance:none;border:0;background:var(--tile);color:var(--tink);border-radius:16px;aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;font:inherit;padding:4px;box-shadow:0 4px 0 #AEBBDA;transition:transform .12s,background .12s,box-shadow .12s}
 .t .e{font-size:clamp(30px,9vw,46px);line-height:1}.t .w{font-size:clamp(11px,3.1vw,14px);font-weight:600;line-height:1.1;text-align:center;overflow-wrap:anywhere}
-.t.sel{background:#5A6B95;color:#fff;transform:scale(.95)}
-.t:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.t.sel{background:#5A6B95;color:#fff;transform:translateY(4px);box-shadow:inset 0 0 0 3px var(--y)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 .shake{animation:shake .35s}
-.lives{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px 0 4px;color:var(--soft)}
+.lives{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px 0 0;color:var(--soft)}
 .lives i{width:14px;height:14px;border-radius:50%;background:var(--y)}.lives i.off{background:#3A4A74}
 .msg{min-height:26px;text-align:center;font-weight:600;color:var(--y)}
-.btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:6px}
-button{font:inherit;font-weight:600;border-radius:999px;min-height:44px;padding:0 20px;cursor:pointer;border:2px solid #fff;background:transparent;color:#fff}
+.btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:4px}
+button{font:inherit;font-weight:600;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;border:2px solid #fff;background:transparent;color:#fff}
 button.main{background:var(--y);border-color:var(--y);color:var(--tink)}
 button:disabled{opacity:.4;cursor:default}
-a.yt{display:inline-flex;align-items:center;gap:8px;font-weight:600;border-radius:999px;min-height:44px;padding:0 20px;background:#FF0033;color:#fff;text-decoration:none}
-a.soc{display:inline-flex;align-items:center;justify-content:center;font-weight:600;border-radius:999px;min-height:44px;padding:0 16px;color:#fff;text-decoration:none}
-.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-.card{background:var(--panel);border-radius:20px;padding:18px;margin-top:18px}
-.card h2{margin:0 0 6px;font-size:24px;line-height:1.1}
+a.knop{display:inline-flex;align-items:center;gap:8px;font-weight:600;border-radius:999px;min-height:44px;padding:0 18px;color:#fff;text-decoration:none}
+.card{background:var(--panel);border-radius:22px;padding:18px;margin-top:18px}
+.card h2,.venster h2{margin:0 0 6px;font-size:22px;line-height:1.15}
 .grid-res{font-size:26px;line-height:1.15;letter-spacing:2px;margin:10px 0}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;margin:12px 0}
-.stats b{display:block;font-size:26px}.stats span{font-size:13px;color:var(--soft)}
-.arch{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
-.arch button{flex:none;scroll-snap-align:start;min-height:40px;padding:0 14px;font-size:14px}
-.arch button.done{background:var(--g);border-color:var(--g);color:var(--tink)}
-.arch button.cur{background:#fff;color:var(--tink)}
-.how{color:var(--soft);font-size:15px}.how p{margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;margin:16px 0 10px}
+.stats div{background:var(--veld);border-radius:14px;padding:8px 4px}
+.stats b{display:block;font-size:26px;line-height:1.2}.stats span{font-size:13px;color:var(--soft)}
 .niv{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--panel);border-radius:999px;padding:5px;margin:0 0 12px}
-.niv[hidden]{display:none}
-#appKnop[hidden]{display:none}
 .niv button{border:0;min-height:42px;padding:0 10px}
 .niv button.aan{background:#fff;color:var(--tink)}
-.niv button.aan.m{background:var(--p);color:#fff}
+.niv button.aan.m{background:var(--p);color:var(--tink)}
 .niv button .ok{font-size:13px}
-.note{font-size:13px;color:var(--soft);text-align:center;margin-top:20px}
+/* menu: vaste balk onderaan op de telefoon */
+.menu{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;justify-content:center;background:#0F1830;padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+.menu>*{flex:1 1 0;max-width:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;padding:0 4px;border:0;border-radius:14px;color:#fff;font-weight:600;font-size:13px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.menu svg{width:24px;height:24px;fill:none;stroke:var(--k);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.menu>.klein{flex-grow:1.45}
+.menu>*:hover{background:var(--panel)}
+/* kalender */
+.kalkop{display:flex;align-items:center;justify-content:space-between;margin:6px 0 8px;font-weight:600;font-size:17px}
+.kalkop button{width:44px;padding:0;border:0;background:var(--veld);font-size:20px;line-height:1}
+.kalkop button:disabled{opacity:.3}
+.kal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.kal span{font-size:13px;color:var(--soft)}
+.kal button{min-height:46px;padding:0;border:0;border-radius:12px;background:var(--veld);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:15px;line-height:1}
+.kal button:disabled{background:none;color:#8291BC;opacity:1}
+.kal button:not(:disabled):hover{background:#3E5290}
+.kal button.cur,.kal button.cur:hover{background:#fff;color:var(--tink)}
+.kal em{display:flex;gap:4px;height:12px}
+.punt{display:inline-block;flex:none;width:12px;height:12px;border-radius:50%;border:2px solid var(--k)}
+.punt.ja{border:0;background:var(--k) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%2316213E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6.3 5.2 8.4 9 4'/%3E%3C/svg%3E")}
+.uitlegpunt{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:13px;color:var(--soft);margin-top:10px}.uitlegpunt span{display:flex;align-items:center;gap:6px}
+.kal .cur .punt:not(.ja){border-color:var(--d)}
+.zij .kalkaart{display:none}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.socials .knop{justify-content:center;padding:0 10px}
+/* vensters */
+.venster{border:0;padding:20px 18px calc(24px + env(safe-area-inset-bottom));background:var(--panel);color:#fff;width:100%;max-width:560px;max-height:88vh;overflow-y:auto;margin:auto auto 0;border-radius:26px 26px 0 0}
+.venster[open]{animation:op .22s ease}
+.venster::backdrop{background:rgba(8,13,30,.72)}
+.vkop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}.vkop h2{margin:0;font-size:25px}
+.dicht{width:44px;padding:0;flex:none;border:0;background:var(--veld);font-size:18px}
+.venster p{margin:8px 0;color:var(--soft)}.venster b{color:#fff}
+.vb{background:var(--veld);border-radius:18px;padding:12px;margin:12px 0}
+.vb .vier{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.vb .vier span{background:#fff;color:var(--tink);border-radius:12px;padding:8px 2px;text-align:center;font-size:13px;font-weight:600;line-height:1.2}.vb .vier span::before{content:attr(data-e);display:block;font-size:30px}
+.vb .row{margin-top:10px;background:var(--y);text-align:center;padding:7px;font-weight:600;animation:none}
+.trap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:12px 0 4px}.trap i{height:18px;border-radius:7px}
+.trapt{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}
+@media(max-width:899px) and (max-height:700px){.t{aspect-ratio:1/.9}.t .e{font-size:clamp(28px,8vw,34px)}}
+@media(max-width:899px) and (max-height:600px){.t{aspect-ratio:1/.76}.t .e{font-size:26px}.lives{margin-top:8px}}
+@media(max-width:899px){header{max-width:560px;margin-inline:auto}
+/* datum en nummer naast het logo, zodat bord én knoppen in één scherm passen */
+.kop{position:absolute;top:calc(16px + env(safe-area-inset-top));right:max(14px,calc(50% - 280px));min-height:36px;margin:0;text-align:right;max-width:calc(100% - 190px);display:block}
+.kop h2{font-size:15px}.kop .sub{font-size:13px;margin:0}.badge{display:none}.breed{display:none}
+header .brand{gap:10px}.logo{width:36px;height:36px}h1{font-size:29px}header{margin-bottom:12px}}
+@media(max-width:374px){.menu>*{font-size:12px}.btns button{padding:0 12px;font-size:15px}.btns{gap:6px}.kop h2{font-size:13px}.kop .sub{font-size:12px}.logo{width:32px;height:32px}h1{font-size:26px}}
+@media(min-width:900px){
+.wrap{padding:22px 24px 40px}
+header{margin-bottom:22px}
+.menu{position:static;background:none;padding:0;gap:8px}
+.menu>*{flex:none;max-width:none;flex-direction:row;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;background:var(--panel);font-size:16px}.menu>*:hover{background:var(--veld)}
+.menu .klein,.klein{display:none}
+.vlak{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:32px;align-items:start}
+.spel,.zij{max-width:none;margin:0;width:100%}
+.zij .kalkaart{display:block}.zij .card:first-child{margin-top:0}
+.t{aspect-ratio:1/.84}.smal{display:none}
+.venster{margin:auto;border-radius:26px;padding:26px}
+}
+@media(min-width:900px) and (max-height:830px){.wrap{padding-top:14px}header{margin-bottom:12px}.t{aspect-ratio:1/.7}.t .e{font-size:42px}.lives{margin-top:10px}}
+@keyframes op{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
 @keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
 @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div class="deco" aria-hidden="true"><i style="background:#2F4785;width:190px;height:190px;left:-90px;top:120px;transform:rotate(-14deg)"></i><i style="background:#2B4079;width:260px;height:260px;right:-120px;top:-70px;transform:rotate(18deg)"></i><i style="background:#1E2C55;width:240px;height:240px;right:-110px;top:560px;transform:rotate(-10deg)"></i></div>
 <div class="wrap">
 <header>
   <div class="brand"><div class="logo"><i style="background:#FFD23F"></i><i style="background:#3BB273"></i><i style="background:#4D9DE0"></i><i style="background:#E85D9A"></i></div>
-  <div><h1>Groep<span>ix</span></h1><div class="sub" id="datum"></div></div></div>
-  <div class="badge" id="nummer"></div>
+  <h1>Groep<span>ix</span></h1></div>
+  <nav class="menu" aria-label="Menu">
+    <button class="klein" data-open="vEerder" style="--k:#FFD23F"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2.5V7M16 2.5V7"/></svg>Eerdere puzzels</button>
+    <button data-open="vUitleg" style="--k:#5FD497"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.2 9.3a2.9 2.9 0 1 1 4.3 2.6c-1 .6-1.5 1-1.5 2.1M12 17.3v.1"/></svg>Uitleg</button>
+    <a href="/werkbladen/" style="--k:#74B8F0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8.5L19 7v14.5H6zM14 2.5V7.5h5M9 12h7M9 16h7"/></svg>Werkbladen</a>
+    <button id="menuApp" data-open="vApp" style="--k:#F58BB9"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="3"/><path d="M11 18.5h2"/></svg>App</button>
+  </nav>
 </header>
+<div class="vlak">
+<main class="spel">
+<div class="kop"><div><h2 id="kopje">Puzzel van vandaag</h2><div class="sub" id="datum"></div></div><div class="badge" id="nummer"></div></div>
 <div class="niv" id="niv" hidden role="tablist" aria-label="Kies je puzzel"><button id="nivM" role="tab">🙂 Makkelijk</button><button id="nivH" role="tab" class="m">🔥 Moeilijk</button></div>
 <div class="found" id="found"></div>
 <div class="grid" id="grid" role="group" aria-label="Puzzel"></div>
@@ -108,39 +172,40 @@ a.soc:focus-visible,a.yt:focus-visible{outline:3px solid var(--y);outline-offset
 <div class="card" id="uitslag" hidden>
   <h2 id="uitkop"></h2>
   <div class="grid-res" id="res"></div>
-  <div class="btns" style="justify-content:flex-start"><button class="main" id="deelnu">Deel met vrienden 📲</button><a class="yt" id="wa" style="background:#25D366" href="https://wa.me/" target="_blank" rel="noopener">💬 WhatsApp</a><button id="deel">Kopieer</button><a class="yt" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ Bekijk de video op YouTube</a></div>
+  <div class="btns" style="justify-content:flex-start"><button class="main" id="deelnu">Deel met vrienden 📲</button><a class="knop" id="wa" style="background:#25D366;color:var(--tink)" href="https://wa.me/" target="_blank" rel="noopener">💬 WhatsApp</a><button id="deel">Kopieer</button></div>
   <div class="btns" style="justify-content:flex-start;margin-top:10px"><button id="ander" hidden></button></div>
   <div class="stats"><div><b id="sGesp">0</b><span>gespeeld</span></div><div><b id="sReeks">0</b><span>dagen op rij</span></div><div><b id="sFout">0</b><span>zonder fouten</span></div></div>
   <div class="sub" id="aftel"></div>
+  <div class="btns" id="appTip" style="justify-content:flex-start;margin-top:12px"><button data-open="vApp">Zet Groepix op je telefoon</button></div>
 </div>
-<div class="card how" id="app">
-  <h2>Groepix als app 📱</h2>
+</main>
+<aside class="zij">
+<div class="card kalkaart"><h2>Eerdere puzzels</h2><div class="kalender"></div></div>
+<div class="card"><h2>Elke dag een video-puzzel</h2><div class="sub">Lukt het jou binnen 15 seconden? Volg @groepix.nl</div>
+<div class="socials">
+<a class="knop" style="background:#E0002D" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ YouTube</a>
+<a class="knop" style="background:#000" href="https://www.tiktok.com/@groepix.nl" target="_blank" rel="noopener">♪ TikTok</a>
+<a class="knop" style="background:linear-gradient(45deg,#C2410C,#C2246B,#7A2FA0)" href="https://www.instagram.com/groepix.nl/" target="_blank" rel="noopener">◎ Instagram</a>
+<a class="knop" style="background:#1467D6" href="https://www.facebook.com/profile.php?id=61595818173992" target="_blank" rel="noopener">f Facebook</a>
+</div></div>
+</aside>
+</div>
+</div>
+<dialog class="venster" id="vEerder" aria-labelledby="hE"><div class="vkop"><h2 id="hE">Eerdere puzzels</h2><button class="dicht" aria-label="Sluiten">✕</button></div><div class="kalender"></div></dialog>
+<dialog class="venster" id="vUitleg" aria-labelledby="hU"><div class="vkop"><h2 id="hU">Hoe werkt het?</h2><button class="dicht" aria-label="Sluiten">✕</button></div>
+  <p>Vind <b>4 groepen van 4 plaatjes</b> die iets gemeen hebben. Kies 4 plaatjes en druk op Controleer. Je mag 4 fouten maken.</p>
+  <div class="vb"><div class="vier"><span data-e="🍎">appel</span><span data-e="🍌">banaan</span><span data-e="🍓">aardbei</span><span data-e="🍐">peer</span></div><div class="row">Dit is een groep: fruit</div></div>
+  <p>Elke groep heeft een kleur. Geel is de makkelijkste, roze de lastigste, maar wel logisch.</p>
+  <div class="trap" aria-hidden="true"><i style="background:#FFD23F"></i><i style="background:#3BB273"></i><i style="background:#4D9DE0"></i><i style="background:#E85D9A"></i></div><div class="trapt"><span>makkelijkst</span><span>lastigst</span></div>
+  <p>Elke dag twee nieuwe puzzels: een <b>makkelijke</b> 🙂, fijn voor kinderen en in de klas, en een <b>moeilijke</b> 🔥 voor wie een echte uitdaging wil. Deel je kleuren met vrienden en kijk wie het best scoort!</p>
+  <p>Groepix is een gratis Nederlandse plaatjespuzzel, een beetje zoals Connections van de New York Times, maar dan met plaatjes. Leuk voor kinderen vanaf een jaar of 8, voor ouders, opa's en oma's, en voor in de klas.</p>
+</dialog>
+<dialog class="venster" id="vApp" aria-labelledby="hA"><div class="vkop"><h2 id="hA">Groepix als app</h2><button class="dicht" aria-label="Sluiten">✕</button></div>
   <p>Zet Groepix op je telefoon en open de puzzel van vandaag met één tik. Gratis, zonder appwinkel.</p>
   <div class="btns" id="appKnop" style="justify-content:flex-start" hidden><button class="main" id="installeer">Installeer Groepix</button></div>
   <p id="appIphone">Op iPhone: open groepix.nl in Safari, tik op de deelknop (vierkantje met pijl omhoog, soms eerst op •••) en kies <b>Zet op beginscherm</b>.</p>
   <p id="appAndroid">Op Android: open groepix.nl in Chrome, tik op het menu ⋮ en kies <b>Toevoegen aan startscherm</b> of <b>App installeren</b>.</p>
-</div>
-<div class="card">
-  <h2>Eerdere puzzels</h2>
-  <div class="arch" id="arch"></div>
-</div>
-<div class="card how">
-  <h2>Hoe werkt het?</h2>
-  <p>Groepix is een gratis Nederlandse plaatjespuzzel, een beetje zoals Connections van de New York Times, maar dan met plaatjes. Leuk voor kinderen vanaf een jaar of 8, voor ouders, opa's en oma's, en voor in de klas.</p>
-  <p>Vind 4 groepen van 4 plaatjes die iets gemeen hebben. Kies 4 plaatjes en druk op Controleer.</p>
-  <p>🟡 geel is de makkelijkste groep, 🩷 roze de lastigste, maar wel logisch. Je mag 4 fouten maken.</p>
-  <p>Elke dag twee nieuwe puzzels: een <b>makkelijke</b> 🙂, fijn voor kinderen en in de klas, en een <b>moeilijke</b> 🔥 voor wie een echte uitdaging wil. Deel je kleuren met vrienden en kijk wie het best scoort!</p>
-</div>
-<div class="card" style="text-align:center"><h2>Voor in de klas 🍎</h2><p class="how" style="margin:6px 0 12px">Gratis werkbladen met Groepix-puzzels om te printen, met antwoorden.</p><a class="yt" style="background:var(--y);color:var(--tink)" href="/werkbladen/">Naar de werkbladen</a></div>
-<div class="card" style="text-align:center"><h2>Elke dag een video-puzzel</h2><p class="how" style="margin:6px 0 12px">Lukt het jou binnen 15 seconden? Volg Groepix en mis geen puzzel.</p>
-<div class="socials">
-<a class="soc" style="background:#FF0033" href="https://www.youtube.com/channel/UCMN3g-zUSwGqi3qlAoFiRYw" target="_blank" rel="noopener">▶ YouTube</a>
-<a class="soc" style="background:#000;border:2px solid #25F4EE" href="https://www.tiktok.com/@groepix.nl" target="_blank" rel="noopener">♪ TikTok</a>
-<a class="soc" style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)" href="https://www.instagram.com/groepix.nl/" target="_blank" rel="noopener">◎ Instagram</a>
-<a class="soc" style="background:#1877F2" href="https://www.facebook.com/profile.php?id=61595818173992" target="_blank" rel="noopener">f Facebook</a>
-</div></div>
-<p class="note">Ook te volgen als @groepix.nl op TikTok, Instagram, Facebook en YouTube</p>
-</div>
+</dialog>
 <script>
 {
 const KLEUR=['#FFD23F','#3BB273','#4D9DE0','#E85D9A'], VAK=['🟨','🟩','🟦','🟪'];
@@ -149,26 +214,30 @@ const datumNu=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMon
 let geladen='';
 let PUZ=[],vandaag=0;
 const fmt=i=>new Date(PUZ[i].datum+'T12:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
-const kort=i=>new Date(PUZ[i].datum+'T12:00').toLocaleDateString('nl-NL',{day:'numeric',month:'short'});
+const kort=i=>new Date(PUZ[i].datum+'T12:00').toLocaleDateString('nl-NL',{weekday:'short',day:'numeric',month:'short'});
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let opslag={};try{opslag=JSON.parse(localStorage.getItem('groepix')||'{}')}catch(e){}
+// Telt anoniem in GoatCounter dat iets gebruikt wordt; geen scores of persoonsgegevens.
+const tel=(path,title)=>{try{window.goatcounter?.count?.({path,title,event:true})}catch(e){}};
+const begonnen=new Set();
 const bewaar=()=>{try{localStorage.setItem('groepix',JSON.stringify(opslag))}catch(e){}};
+let maand='',volgende=-1;
 let dag,pz,over,sel,gevonden,pogingen,klaar;
 function laad(i){
   dag=i;pz=PUZ[i];sel=[];gevonden=[];pogingen=[];klaar=false;
   over=[...pz.raster];
   const s=opslag[pz.id];
   if(s){pogingen=s.pogingen;gevonden=s.gevonden;over=pz.raster.filter(e=>!gevonden.some(g=>pz.groepen[g].emoji.includes(e)));klaar=s.klaar}
-  $('nummer').textContent=pz.nr;$('datum').textContent=(pz.datum===PUZ[vandaag].datum?(pz.niveau==='moeilijk'?'Moeilijke puzzel van vandaag · ':'Puzzel van vandaag · '):'')+fmt(i);
+  $('nummer').textContent=pz.nr;$('kopje').textContent=pz.datum===PUZ[vandaag].datum?'Puzzel van vandaag':'Eerdere puzzel';$('datum').innerHTML=`<span class="breed">${esc(fmt(i))}</span><span class="smal">${esc(pz.nr)} · ${esc(kort(i))}</span>`;maand=pz.datum.slice(0,7);
   const zus=zusje(i);$('niv').hidden=zus<0;
   if(zus>=0){const m=pz.niveau==='moeilijk';const iM=m?zus:i,iH=m?i:zus;
     $('nivM').className=m?'':'aan';$('nivH').className='m'+(m?' aan':'');$('nivM').dataset.i=iM;$('nivH').dataset.i=iH;
     $('nivM').setAttribute('aria-selected',!m);$('nivH').setAttribute('aria-selected',m);
     $('nivM').innerHTML='🙂 Makkelijk'+(opslag[PUZ[iM].id]&&opslag[PUZ[iM].id].klaar?' <span class="ok">✓</span>':'');
     $('nivH').innerHTML='🔥 Moeilijk'+(opslag[PUZ[iH].id]&&opslag[PUZ[iH].id].klaar?' <span class="ok">✓</span>':'')}
-  try{localStorage.setItem('groepix-niveau',pz.niveau)}catch(e){}
-  $('msg').textContent='';teken();archief();if(klaar)einde(false);else $('uitslag').hidden=true;
+  if(zus>=0){try{localStorage.setItem('groepix-niveau',pz.niveau)}catch(e){}}
+  $('msg').textContent=pogingen.length?'':'Zoek 4 plaatjes die bij elkaar horen';teken();archief();if(klaar)einde(false);else $('uitslag').hidden=true;
 }
 function zusje(i){const d=PUZ[i].datum;return PUZ.findIndex((p,j)=>j!==i&&p.datum===d)}
 function fouten(){return pogingen.filter(p=>!p.goed).length}
@@ -192,10 +261,10 @@ function check(){
     if(fouten()>=4){for(let k=0;k<4;k++)if(!gevonden.includes(k))gevonden.push(k);over=[]}
   }
   opslag[pz.id]={pogingen,gevonden,klaar,gewonnen:klaar&&fouten()<4,dag};bewaar();
-  teken();if(klaar)einde(true);
+  teken();if(klaar){einde(true);tel('puzzel-klaar','Puzzel klaar')}
 }
 function uitslagTekst(){
-  return `Groepix ${pz.nr} ${pz.niveau==='moeilijk'?'🔥':'🙂'}\n`+pogingen.map(p=>p.kleuren.map(k=>VAK[k]).join('')).join('\n')+`\nLukt het jou beter? 😏 Speel mee: groepix.nl`;
+  return `Groepix ${pz.nr} ${pz.niveau==='moeilijk'?'🔥':'🙂'}\n`+pogingen.map(p=>p.kleuren.map(k=>VAK[k]).join('')).join('\n')+`\nLukt het jou beter? 😏 Speel mee: https://groepix.nl/?puzzel=${encodeURIComponent(pz.id)}`;
 }
 function einde(nu){
   const gew=fouten()<4;
@@ -208,31 +277,54 @@ function einde(nu){
     if(ps.some(x=>x&&x.gewonnen))r++;else if(k===0&&!ps.some(x=>x&&x.klaar))return;else r=-r-1});
   $('sReeks').textContent=r<0?-r-1:r;
   const z=zusje(dag);const zs=z>=0&&opslag[PUZ[z].id];
-  $('ander').hidden=z<0||(zs&&zs.klaar);
-  if(z>=0){$('ander').className=PUZ[z].niveau==='moeilijk'?'main':'';$('ander').textContent=PUZ[z].niveau==='moeilijk'?'Durf je de moeilijke aan? 🔥':'Speel ook de makkelijke 🙂'}
+  // Eerst de andere puzzel van dezelfde dag, daarna de nieuwste die nog niet gespeeld is.
+  const open=p=>!(opslag[p.id]&&opslag[p.id].klaar);volgende=z>=0&&!(zs&&zs.klaar)?z:PUZ.reduce((a,p,k)=>open(p)?k:a,-1);
+  $('ander').hidden=volgende<0;
+  if(volgende>=0){const v=PUZ[volgende];$('ander').textContent=volgende!==z?'Speel nog een puzzel: '+kort(volgende):v.niveau==='moeilijk'?'Durf je de moeilijke aan? 🔥':'Speel ook de makkelijke 🙂'}
   $('uitslag').hidden=false;if(nu)$('uitslag').scrollIntoView({behavior:'smooth',block:'start'});aftel();archief();
 }
 function aftel(){
   const n=new Date(),m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1),s=Math.max(0,(m-n)/1000|0);
   $('aftel').textContent=`Nieuwe puzzels over ${s/3600|0} uur en ${(s%3600)/60|0} minuten`;
 }
+// Kalender: één maand tegelijk, per dag een bolletje voor de makkelijke (geel) en de moeilijke (roze) puzzel; gevuld = gespeeld.
 function archief(){
-  $('arch').innerHTML=PUZ.map((p,i)=>({p,i})).reverse().map(({p,i})=>`<button data-i="${i}" class="${i===dag?'cur':opslag[p.id]&&opslag[p.id].klaar?'done':''}">${esc(kort(i))} · ${p.niveau==='moeilijk'?'🔥':'🙂'} ${esc(p.nr)}</button>`).join('');
+  const [j,m]=maand.split('-').map(Number),eerste=new Date(j,m-1,1,12),leeg=(eerste.getDay()+6)%7,aantal=new Date(j,m,0).getDate();
+  const isKlaar=p=>!!(opslag[p.id]&&opslag[p.id].klaar);
+  let h=['ma','di','wo','do','vr','za','zo'].map(d=>`<span>${d}</span>`).join('')+'<span></span>'.repeat(leeg);
+  for(let d=1;d<=aantal;d++){
+    const datum=maand+'-'+String(d).padStart(2,'0'),ps=PUZ.filter(p=>p.datum===datum);
+    if(!ps.length){h+=`<button disabled>${d}</button>`;continue}
+    const naam=fmt(PUZ.indexOf(ps[0]))+': '+ps.map(p=>p.niveau+(isKlaar(p)?' gespeeld':' nog niet gespeeld')).join(', ');
+    h+=`<button data-d="${datum}" class="${datum===pz.datum?'cur':''}" aria-label="${esc(naam)}">${d}<em>${ps.map(p=>`<i class="punt${isKlaar(p)?' ja':''}" style="${p.niveau==='moeilijk'?'--k:#F58BB9;--d:#B02466':'--k:#FFD23F;--d:#8A6A00'}"></i>`).join('')}</em></button>`;
+  }
+  const titel=eerste.toLocaleDateString('nl-NL',{month:'long',year:'numeric'});
+  const html=`<div class="kalkop"><button data-m="-1" aria-label="Vorige maand"${maand<=PUZ[0].datum.slice(0,7)?' disabled':''}>‹</button><span>${titel}</span><button data-m="1" aria-label="Volgende maand"${maand>=PUZ[PUZ.length-1].datum.slice(0,7)?' disabled':''}>›</button></div><div class="kal">${h}</div><div class="uitlegpunt"><span><i class="punt" style="--k:#FFD23F"></i>makkelijk</span><span><i class="punt" style="--k:#F58BB9"></i>moeilijk</span><span><i class="punt ja" style="--k:#fff"></i>gespeeld</span></div>`;
+  document.querySelectorAll('.kalender').forEach(k=>k.innerHTML=html);
 }
 $('grid').addEventListener('click',ev=>{const b=ev.target.closest('.t');if(!b||klaar)return;const e=b.dataset.e;
-  if(sel.includes(e))sel=sel.filter(x=>x!==e);else if(sel.length<4)sel.push(e);$('msg').textContent='';teken()});
+  if(sel.includes(e))sel=sel.filter(x=>x!==e);else if(sel.length<4)sel.push(e);if(!pogingen.length&&!begonnen.has(pz.id)){begonnen.add(pz.id);tel('puzzel-begonnen','Puzzel begonnen')}$('msg').textContent='';teken()});
 $('check').addEventListener('click',check);
 $('wis').addEventListener('click',()=>{sel=[];teken()});
 $('hussel').addEventListener('click',()=>{for(let i=over.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[over[i],over[j]]=[over[j],over[i]]}teken()});
-$('deelnu').addEventListener('click',async()=>{const t=uitslagTekst().replace('groepix.nl','https://groepix.nl');
+$('deelnu').addEventListener('click',async()=>{tel('gedeeld','Gedeeld');const t=uitslagTekst();
   if(navigator.share){try{await navigator.share({text:t})}catch(e){}}
   else{window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank','noopener')}});
-$('wa').addEventListener('click',ev=>{ev.preventDefault();window.open('https://wa.me/?text='+encodeURIComponent(uitslagTekst().replace('groepix.nl','https://groepix.nl')),'_blank','noopener')});
+$('wa').addEventListener('click',ev=>{tel('gedeeld','Gedeeld');ev.preventDefault();window.open('https://wa.me/?text='+encodeURIComponent(uitslagTekst()),'_blank','noopener')});
 if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{})}
-$('deel').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(uitslagTekst());$('deel').textContent='Gekopieerd! Plak hem in de app 📋'}catch(e){$('deel').textContent='Kopiëren lukte niet';$('res').textContent=uitslagTekst()}});
+$('deel').addEventListener('click',async()=>{tel('gedeeld','Gedeeld');try{await navigator.clipboard.writeText(uitslagTekst());$('deel').textContent='Gekopieerd! Plak hem in de app 📋'}catch(e){$('deel').textContent='Kopiëren lukte niet';$('res').textContent=uitslagTekst()}});
 ['nivM','nivH'].forEach(k=>$(k).addEventListener('click',()=>{const i=+$(k).dataset.i;if(i!==dag)laad(i)}));
-$('ander').addEventListener('click',()=>{const z=zusje(dag);if(z>=0){laad(z);window.scrollTo({top:0,behavior:'smooth'})}});
-$('arch').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){laad(+b.dataset.i);window.scrollTo({top:0,behavior:'smooth'})}});
+$('ander').addEventListener('click',()=>{if(volgende>=0){laad(volgende);window.scrollTo({top:0,behavior:'smooth'})}});
+document.querySelectorAll('.kalender').forEach(k=>k.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;
+  if(b.dataset.m){const [j,m]=maand.split('-').map(Number),n=new Date(j,m-1+Number(b.dataset.m),1);maand=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0');archief();
+    const zelfde=k.querySelector(`[data-m="${b.dataset.m}"]`);(zelfde.disabled?k.querySelector('[data-m]:not(:disabled)'):zelfde)?.focus();return}
+  let niveau=pz.niveau;try{niveau=localStorage.getItem('groepix-niveau')||niveau}catch(e){}
+  const ps=PUZ.filter(p=>p.datum===b.dataset.d);laad(PUZ.indexOf(ps.find(p=>p.niveau===niveau)||ps[0]));
+  if(b.dataset.d!==PUZ[vandaag].datum)tel('eerdere-puzzel','Eerdere puzzel geopend');
+  $('vEerder').close();window.scrollTo({top:0,behavior:'smooth'})}));
+// Vensters: openen met een knop, sluiten met het kruisje, Escape of een tik ernaast.
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.open==='vEerder'&&!PUZ.length)return;if(b.dataset.open==='vUitleg')tel('uitleg-geopend','Uitleg geopend');$(b.dataset.open).showModal()}));
+document.querySelectorAll('.venster').forEach(v=>v.addEventListener('click',ev=>{if(ev.target===v||ev.target.closest('.dicht'))v.close()}));
 setInterval(aftel,30000);
 function haalPuzzels(){
 const vandaagStr=datumNu();
@@ -242,7 +334,10 @@ return fetch('puzzels.json',{cache:'no-cache'}).then(r=>r.json()).then(lijst=>{
   if(!PUZ.length){$('msg').textContent='De eerste puzzel komt eraan!';return}
   const laatste=PUZ[PUZ.length-1].datum;vandaag=PUZ.findIndex(p=>p.datum===laatste);
   let voorkeur='makkelijk';try{voorkeur=localStorage.getItem('groepix-niveau')||'makkelijk'}catch(e){}
-  const z=zusje(vandaag);laad(z>=0&&PUZ[vandaag].niveau!==voorkeur?z:vandaag);geladen=vandaagStr;
+  // Gedeelde link (?puzzel=nr56) opent precies die puzzel; toekomstige puzzels zitten niet in PUZ. Daarna weg uit de adresbalk.
+  const via=new URLSearchParams(location.search).get('puzzel'),gedeeld=via?PUZ.findIndex(p=>p.id===via):-1;
+  if(via)history.replaceState(null,'',location.pathname);
+  const z=zusje(vandaag);laad(gedeeld>=0?gedeeld:z>=0&&PUZ[vandaag].niveau!==voorkeur?z:vandaag);geladen=vandaagStr;
 }).catch(()=>{if(!PUZ.length)$('msg').textContent='De puzzel kon niet geladen worden. Probeer het later nog eens.'});
 }
 haalPuzzels();
@@ -252,12 +347,12 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 const isIphone=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const isAndroid=/Android/.test(navigator.userAgent);
-$('app').hidden=isApp;
+$('menuApp').hidden=$('appTip').hidden=isApp;
 if(isIphone)$('appAndroid').hidden=true;
 if(isAndroid)$('appIphone').hidden=true;
 let vraag=null;
 addEventListener('beforeinstallprompt',ev=>{ev.preventDefault();vraag=ev;$('appKnop').hidden=false;$('appIphone').hidden=$('appAndroid').hidden=true});
-addEventListener('appinstalled',()=>{$('app').hidden=true});
+addEventListener('appinstalled',()=>{tel('app-geinstalleerd','App geïnstalleerd');$('menuApp').hidden=$('appTip').hidden=true;$('vApp').close()});
 $('installeer').addEventListener('click',async()=>{if(!vraag)return;const v=vraag;vraag=null;v.prompt();
   const k=await v.userChoice;if(k.outcome!=='accepted'){$('appKnop').hidden=true;$('appAndroid').hidden=false}});
 }
