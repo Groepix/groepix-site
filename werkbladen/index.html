@@ -68,5 +68,7 @@ fetch('werkbladen.json',{cache:'no-store'}).then(r=>r.json()).then(l=>{
   <a class="btn" href="groepix-werkblad-${w.nummer}.pdf" download>⬇ Download ${e(w.titel.toLowerCase())} (pdf)</a></div></div>`).join('')
 }).catch(()=>{document.getElementById('lijst').innerHTML='<div class="card wb"><div><h2>Werkblad 1</h2><a class="btn" href="groepix-werkblad-1.pdf" download>⬇ Download werkblad 1 (pdf)</a></div></div>'});
 </script>
+<script data-goatcounter="https://groepix.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
