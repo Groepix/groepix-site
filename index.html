@@ -274,7 +274,7 @@ function einde(nu){
   $('sGesp').textContent=ds.length;$('sFout').textContent=ds.filter(s=>s.gewonnen&&s.pogingen.every(p=>p.goed)).length;
   const dagen=[...new Set(PUZ.map(p=>p.datum))].reverse();let r=0;
   dagen.forEach((d,k)=>{if(r<0)return;const ps=PUZ.filter(p=>p.datum===d).map(p=>opslag[p.id]);
-    if(ps.some(x=>x&&x.gewonnen))r++;else if(k===0&&!ps.some(x=>x&&x.klaar))return;else r=-r-1});
+    if(ps.some(x=>x&&x.klaar))r++;else if(k===0)return;else r=-r-1});
   $('sReeks').textContent=r<0?-r-1:r;
   const z=zusje(dag);const zs=z>=0&&opslag[PUZ[z].id];
   // Eerst de andere puzzel van dezelfde dag, daarna de nieuwste die nog niet gespeeld is.
